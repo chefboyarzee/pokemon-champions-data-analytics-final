@@ -1,0 +1,263 @@
+showdownId,name,types,type_1,type_2,total,spe,speed_tier,weak_count,resist_count,tourney_usage_percentile,ladder_vs_tourney_gap,ladder_favored
+rillaboom,Rillaboom,Grass,grass,,705,105,fast,5,4,1.0,-0.0025542784163473664,0
+sneasler,Sneasler,Fighting/Poison,fighting,poison,685,140,very fast,3,6,0.9961685823754789,0.0025542784163473664,0
+incineroar,Incineroar,Fire/Dark,fire,dark,705,80,medium,4,7,0.9923371647509579,-0.0025542784163473664,0
+salamence,Salamence,Dragon/Flying,dragon,flying,775,120,fast,4,6,0.9616858237547893,-0.0063856960408683605,0
+indeedeef,Indeedee-F,Psychic/Normal,psychic,normal,650,105,fast,2,2,0.946360153256705,0.028097062579821253,1
+garchomp,Garchomp,Dragon/Ground,dragon,ground,775,122,fast,3,4,0.9885057471264368,0.0,0
+kingambit,Kingambit,Dark/Steel,dark,steel,725,70,slow,3,11,0.9808429118773946,-0.003831417624521105,0
+gholdengo,Gholdengo,Steel/Ghost,steel,ghost,725,104,fast,4,12,0.9770114942528736,-0.024265644955300147,0
+basculegion,Basculegion,Water/Ghost,water,ghost,705,98,medium,4,8,0.9693486590038314,-0.0063856960408684715,0
+golisopod,Golisopod,Bug/Water,bug,water,705,60,slow,3,5,0.9233716475095786,0.025542784163473775,1
+archaludon,Archaludon,Steel/Dragon,steel,dragon,775,105,fast,2,10,0.9655172413793104,0.005108556832694622,0
+pelipper,Pelipper,Water/Flying,water,flying,615,85,medium,2,6,0.9540229885057471,0.008939974457215838,0
+raichu,Raichu,Electric,electric,,660,130,very fast,1,3,0.9846743295019157,-0.015325670498084198,0
+milotic,Milotic,Water,water,,715,101,fast,2,4,0.9272030651340997,0.014048531289910682,0
+charizard,Charizard,Fire/Flying,fire,flying,709,120,fast,3,7,0.9731800766283525,-0.0025542784163474774,0
+farigiraf,Farigiraf,Normal/Psychic,normal,psychic,695,80,medium,2,2,0.9578544061302682,-0.010217113665389466,0
+gardevoir,Gardevoir,Psychic/Fairy,psychic,fairy,693,100,medium,3,3,0.8812260536398467,0.039591315453384346,1
+sylveon,Sylveon,Fairy,fairy,,700,80,medium,2,4,0.9348659003831418,-0.005108556832694733,0
+tyranitar,Tyranitar,Rock/Dark,rock,dark,775,81,medium,7,7,0.9157088122605364,0.019157088122605415,0
+whimsicott,Whimsicott,Grass/Fairy,grass,fairy,655,136,very fast,5,7,0.9195402298850575,0.03192848020434236,1
+arcaninehisui,Arcanine-Hisui,Fire/Rock,fire,rock,730,110,fast,4,7,0.9310344827586207,-0.056194125159642394,0
+staraptor,Staraptor,Normal/Flying,normal,flying,660,120,fast,3,4,0.9425287356321839,-0.003831417624520994,0
+armarouge,Armarouge,Fire/Psychic,fire,psychic,700,95,medium,5,7,0.8620689655172413,0.04342273307790545,1
+volcarona,Volcarona,Bug/Fire,bug,fire,725,120,fast,3,6,0.9386973180076629,-0.02937420178799499,0
+indeedee,Indeedee,Psychic/Normal,psychic,normal,650,115,fast,2,2,0.8697318007662835,0.03448275862068961,1
+sinistcha,Sinistcha,Grass/Ghost,grass,ghost,683,90,medium,5,6,0.9118773946360154,0.00766283524904221,0
+metagross,Metagross,Steel/Psychic,steel,psychic,775,90,medium,4,10,0.8390804597701149,0.049808429118774034,1
+torkoal,Torkoal,Fire,fire,,645,40,slow,3,6,0.8505747126436781,0.028097062579821253,1
+excadrill,Excadrill,Ground/Steel,ground,steel,683,108,fast,4,10,0.9042145593869731,-0.0012771392081736277,0
+politoed,Politoed,Water,water,,675,90,medium,2,4,0.8773946360153256,-0.0025542784163473664,0
+floetteeternal,Floette-Eternal,Fairy,fairy,,726,112,fast,2,4,0.9501915708812261,-0.054916985951468766,0
+grimmsnarl,Grimmsnarl,Dark/Fairy,dark,fairy,685,80,medium,3,4,0.896551724137931,-0.011494252873563315,0
+swampert,Swampert,Water/Ground,water,ground,710,80,medium,1,5,0.8582375478927203,0.026819923371647403,1
+lucario,Lucario,Fighting/Steel,fighting,steel,700,110,fast,3,9,0.8122605363984674,0.014048531289910682,0
+froslass,Froslass,Ice/Ghost,ice,ghost,655,130,very fast,5,5,0.89272030651341,-0.02171136653895278,0
+gengar,Gengar,Ghost/Poison,ghost,poison,675,130,very fast,4,6,0.8850574712643678,-0.015325670498084198,0
+dragonite,Dragonite,Dragon/Flying,dragon,flying,775,100,medium,4,6,0.8735632183908046,0.0012771392081736277,0
+ninetalesalola,Ninetales-Alola,Ice/Fairy,ice,fairy,680,129,very fast,4,4,0.8160919540229885,0.020434227330779153,0
+venusaur,Venusaur,Grass/Poison,grass,poison,700,100,medium,4,5,0.9080459770114943,-0.019157088122605415,0
+baxcalibur,Baxcalibur,Dragon/Ice,dragon,ice,775,107,fast,5,3,0.7739463601532567,0.03192848020434225,1
+primarina,Primarina,Water/Fairy,water,fairy,705,80,medium,3,7,0.9003831417624522,-0.02809706257982114,0
+sableye,Sableye,Dark/Ghost,dark,ghost,555,70,slow,1,4,0.789272030651341,0.056194125159642394,1
+aerodactyl,Aerodactyl,Rock/Flying,rock,flying,690,150,very fast,5,6,0.8314176245210728,0.0012771392081736277,0
+glimmora,Glimmora,Rock/Poison,rock,poison,700,106,fast,4,6,0.8659003831417624,-0.016602809706258048,0
+corviknight,Corviknight,Flying/Steel,flying,steel,670,87,medium,2,10,0.8275862068965517,-0.02298850574712641,0
+delphox,Delphox,Fire/Psychic,fire,psychic,709,124,fast,5,7,0.8888888888888888,-0.04980842911877392,0
+annihilape,Annihilape,Fighting/Ghost,fighting,ghost,710,110,fast,4,5,0.8352490421455939,-0.003831417624521105,0
+blastoise,Blastoise,Water,water,,705,98,medium,2,4,0.8045977011494253,0.017879948914431787,0
+pawmot,Pawmot,Electric/Fighting,electric,fighting,665,125,fast,3,5,0.7586206896551724,-0.017879948914431565,0
+hatterene,Hatterene,Psychic/Fairy,psychic,fairy,685,49,slow,3,3,0.7969348659003831,0.0025542784163473664,0
+dragapult,Dragapult,Dragon/Ghost,dragon,ghost,775,162,very fast,5,8,0.8084291187739464,-0.008939974457215949,0
+mausholdfour,Maushold-Four,Normal,normal,,645,131,very fast,1,1,0.7854406130268199,0.016602809706257937,0
+kommoo,Kommo-o,Dragon/Fighting,dragon,fighting,775,105,fast,5,7,0.8544061302681992,-0.02937420178799488,0
+absol,Absol,Dark,dark,,640,95,medium,3,3,0.7701149425287356,0.026819923371647514,1
+talonflame,Talonflame,Fire/Flying,fire,flying,674,146,very fast,3,7,0.7777777777777778,0.026819923371647514,1
+ceruledge,Ceruledge,Fire/Ghost,fire,ghost,700,105,fast,5,9,0.7931034482758621,-0.026819923371647625,0
+camerupt,Camerupt,Fire/Ground,fire,ground,635,60,slow,2,6,0.8467432950191571,-0.03192848020434225,0
+hydreigon,Hydreigon,Dark/Dragon,dark,dragon,775,118,fast,5,7,0.7816091954022989,-0.0063856960408684715,0
+blaziken,Blaziken,Fire/Fighting,fire,fighting,705,100,medium,4,6,0.8199233716475096,-0.016602809706258048,0
+typhlosionhisui,Typhlosion-Hisui,Fire/Ghost,fire,ghost,709,115,fast,5,9,0.7164750957854407,0.04469987228607908,1
+mawile,Mawile,Steel/Fairy,steel,fairy,555,70,slow,2,11,0.7662835249042146,0.0012771392081737387,0
+inteleon,Inteleon,Water,water,,705,140,very fast,2,4,0.6187739463601533,0.11685823754789271,1
+gallade,Gallade,Psychic/Fighting,psychic,fighting,693,100,medium,3,2,0.7337164750957854,0.03512132822477654,1
+zoroarkhisui,Zoroark-Hisui,Normal/Ghost,normal,ghost,685,130,very fast,1,5,0.6781609195402298,0.08173690932311628,1
+meowscarada,Meowscarada,Grass/Dark,grass,dark,705,143,very fast,7,7,0.6609195402298851,0.08876117496807145,1
+vivillonfancy,Vivillon-Fancy,Bug/Flying,bug,flying,586,109,fast,5,4,0.8237547892720306,-0.07279693486590033,0
+sirfetchd,Sirfetch’d,Fighting,fighting,,682,85,medium,3,3,0.5977011494252874,0.030651340996168508,1
+tsareena,Tsareena,Grass,grass,,685,92,medium,5,4,0.6973180076628352,0.034482758620689724,1
+espathra,Espathra,Psychic,psychic,,656,125,fast,3,2,0.7432950191570882,0.005108556832694622,0
+rotomwash,Rotom-Wash,Electric/Water,electric,water,695,106,fast,2,5,0.7509578544061303,-0.012771392081736943,0
+alakazam,Alakazam,Psychic,psychic,,675,140,very fast,3,2,0.6283524904214559,0.10344827586206895,1
+kleavor,Kleavor,Bug/Rock,bug,rock,675,105,fast,3,2,0.685823754789272,0.025542784163473775,1
+basculegionf,Basculegion-F,Water/Ghost,water,ghost,705,98,medium,4,8,0.842911877394636,-0.02809706257982114,0
+mimikyu,Mimikyu,Ghost/Fairy,ghost,fairy,651,116,fast,2,4,0.6609195402298851,0.06194125159642405,1
+empoleon,Empoleon,Water/Steel,water,steel,705,80,medium,3,11,0.5881226053639846,0.07726692209450836,1
+weavile,Weavile,Dark/Ice,dark,ice,685,145,very fast,6,4,0.60727969348659,0.07343550446998715,1
+grapploct,Grapploct,Fighting,fighting,,655,62,slow,3,3,0.6436781609195402,0.033205619412516096,1
+malamar,Malamar,Dark/Psychic,dark,psychic,657,93,medium,2,1,0.5651340996168582,0.12196679438058755,1
+chandelure,Chandelure,Ghost/Fire,ghost,fire,695,100,medium,5,9,0.6743295019157088,0.008939974457215838,0
+scizor,Scizor,Bug/Steel,bug,steel,675,85,medium,1,9,0.632183908045977,0.06513409961685823,1
+scovillain,Scovillain,Grass/Fire,grass,fire,661,95,medium,3,4,0.7624521072796935,-0.0753512132822477,0
+pincurchin,Pincurchin,Electric,electric,,610,35,slow,1,3,0.5498084291187739,0.06577266922094516,1
+aegislash,Aegislash,Steel/Ghost,steel,ghost,675,80,medium,4,12,0.7011494252873564,-0.06513409961685823,0
+clefable,Clefable,Fairy,fairy,,658,80,medium,2,4,0.7394636015325671,-0.06641123882503208,0
+kangaskhan,Kangaskhan,Normal,normal,,665,110,fast,1,1,0.7471264367816092,-0.06257982120051087,0
+toxapex,Toxapex,Poison/Water,poison,water,670,55,slow,3,8,0.8007662835249042,-0.09578544061302674,0
+cinderace,Cinderace,Fire,fire,,705,139,very fast,3,6,0.5363984674329502,0.13793103448275867,1
+goodrahisui,Goodra-Hisui,Steel/Dragon,steel,dragon,775,80,medium,2,10,0.5938697318007663,0.06257982120051087,1
+toxtricity,Toxtricity,Electric/Poison,electric,poison,677,95,medium,2,8,0.5498084291187739,0.021072796934865967,0
+meganium,Meganium,Grass,grass,,700,100,medium,5,4,0.7049808429118773,-0.02298850574712641,0
+greninja,Greninja,Water/Dark,water,dark,705,142,very fast,5,7,0.6475095785440613,0.020434227330779042,0
+oranguru,Oranguru,Normal/Psychic,normal,psychic,665,80,medium,2,2,0.5268199233716475,0.13984674329501912,1
+gyarados,Gyarados,Water/Flying,water,flying,715,101,fast,2,6,0.6360153256704981,0.025542784163473775,1
+snorlax,Snorlax,Normal,normal,,715,50,slow,1,1,0.6819923371647509,0.0,0
+meowsticf,Meowstic-F,Psychic,psychic,,641,124,fast,3,2,0.6551724137931034,-0.08939974457215827,0
+overqwil,Overqwil,Dark/Poison,dark,poison,685,105,fast,1,5,0.5804597701149425,0.060664112388250424,1
+samurotthisui,Samurott-Hisui,Water/Dark,water,dark,703,105,fast,5,7,0.5268199233716475,0.06704980842911878,1
+mamoswine,Mamoswine,Ice/Ground,ice,ground,705,100,medium,5,2,0.6513409961685823,-0.040868454661558085,0
+bellibolt,Bellibolt,Electric,electric,,670,65,slow,1,3,0.38697318007662834,0.23627075351213284,1
+altaria,Altaria,Dragon/Flying,dragon,flying,665,100,medium,4,6,0.6934865900383141,-0.08173690932311617,0
+sceptile,Sceptile,Grass,grass,,705,140,very fast,5,4,0.7241379310344828,-0.017879948914431676,0
+scrafty,Scrafty,Dark/Fighting,dark,fighting,663,78,medium,3,4,0.7279693486590039,-0.10217113665389532,0
+rotomheat,Rotom-Heat,Electric/Fire,electric,fire,695,106,fast,3,8,0.7088122605363985,-0.02937420178799488,0
+lopunny,Lopunny,Normal,normal,,655,125,fast,1,1,0.6896551724137931,-0.10217113665389532,0
+araquanid,Araquanid,Water/Bug,water,bug,629,62,slow,3,5,0.6187739463601533,-0.005747126436781658,0
+pyroar,Pyroar,Fire/Normal,fire,normal,682,126,very fast,4,7,0.7547892720306514,-0.13282247765006394,0
+drampa,Drampa,Normal/Dragon,normal,dragon,660,56,slow,4,5,0.7203065134099617,-0.015325670498084198,0
+toxtricitylowkey,Toxtricity-Low-Key,Electric/Poison,electric,poison,677,95,medium,2,8,0.3716475095785441,0.10727969348659,1
+tinkaton,Tinkaton,Fairy/Steel,fairy,steel,681,114,fast,2,11,0.6245210727969349,-0.048531289910600295,0
+gliscor,Gliscor,Ground/Flying,ground,flying,685,115,fast,2,5,0.6666666666666666,-0.010217113665389466,0
+klefki,Klefki,Steel/Fairy,steel,fairy,645,95,medium,2,11,0.6015325670498084,-0.04214559386973182,0
+lycanrocdusk,Lycanroc-Dusk,Rock,rock,,662,130,very fast,5,4,0.7126436781609196,-0.16602809706257982,0
+ninetales,Ninetales,Fire,fire,,680,120,fast,3,6,0.5574712643678161,0.03256704980842906,1
+starmie,Starmie,Water/Psychic,water,psychic,695,135,very fast,5,6,0.5651340996168582,0.03128991060025543,1
+vanilluxe,Vanilluxe,Ice,ice,,710,99,medium,4,1,0.5727969348659003,-0.028735632183907955,0
+meowstic,Meowstic,Psychic,psychic,,641,124,fast,3,2,0.5019157088122606,0.06768837803320571,1
+jolteon,Jolteon,Electric,electric,,700,150,very fast,1,3,0.47701149425287354,0.07854406130268204,1
+slowkinggalar,Slowking-Galar,Poison/Psychic,poison,psychic,665,50,slow,3,4,0.4540229885057471,0.10025542784163471,1
+umbreon,Umbreon,Dark,dark,,700,85,medium,3,3,0.47126436781609193,0.09450830140485311,1
+clawitzer,Clawitzer,Water,water,,675,79,medium,2,4,0.39846743295019155,0.09323116219667948,1
+aggron,Aggron,Steel/Rock,steel,rock,705,70,slow,3,9,0.5172413793103449,0.0012771392081736277,0
+hawlucha,Hawlucha,Fighting/Flying,fighting,flying,675,138,very fast,5,5,0.6704980842911877,-0.09833971902937422,0
+azumarill,Azumarill,Water/Fairy,water,fairy,595,70,slow,3,7,0.44061302681992337,0.08684546615581096,1
+skeledirge,Skeledirge,Fire/Ghost,fire,ghost,705,86,medium,5,9,0.4118773946360153,0.09003831417624525,1
+spiritomb,Spiritomb,Ghost/Dark,ghost,dark,660,55,slow,1,4,0.367816091954023,0.1839080459770115,1
+arcanine,Arcanine,Fire,fire,,730,115,fast,3,6,0.47701149425287354,0.0006385696040868138,0
+skarmory,Skarmory,Steel/Flying,steel,flying,640,90,medium,2,10,0.5421455938697318,-0.0261813537675607,0
+eelektross,Eelektross,Electric,electric,,690,70,slow,1,3,0.5574712643678161,-0.03384418901660291,0
+ampharos,Ampharos,Electric,electric,,685,75,medium,1,3,0.4540229885057471,0.04278416347381869,1
+slowbro,Slowbro,Water/Psychic,water,psychic,665,50,slow,5,6,0.6398467432950191,-0.1545338441890166,0
+steelix,Steelix,Steel/Ground,steel,ground,685,50,slow,4,10,0.4540229885057471,0.0338441890166028,1
+audino,Audino,Normal,normal,,620,70,slow,1,1,0.49233716475095785,0.013409961685823701,0
+abomasnow,Abomasnow,Grass/Ice,grass,ice,669,80,medium,7,4,0.4367816091954023,0.06257982120051081,1
+ditto,Ditto,Normal,normal,,463,68,slow,1,1,0.4540229885057471,0.008301404853129024,0
+raichualola,Raichu-Alola,Electric/Psychic,electric,psychic,660,130,very fast,4,5,0.342911877394636,0.06704980842911873,1
+heliolisk,Heliolisk,Electric/Normal,electric,normal,656,129,very fast,2,4,0.3793103448275862,0.09578544061302685,1
+houndoom,Houndoom,Dark/Fire,dark,fire,675,115,fast,4,7,0.4827586206896552,-0.0012771392081736277,0
+slowbrogalar,Slowbro-Galar,Poison/Psychic,poison,psychic,665,50,slow,3,4,0.12643678160919541,0.3128991060025543,1
+crabominable,Crabominable,Fighting/Ice,fighting,ice,653,63,slow,6,3,0.3946360153256705,0.024265644955300092,0
+serperior,Serperior,Grass,grass,,703,133,very fast,5,4,0.40229885057471265,0.09833971902937416,1
+alcremie,Alcremie,Fairy,fairy,,670,84,medium,2,4,0.5727969348659003,-0.028735632183907955,0
+golurk,Golurk,Ground/Ghost,ground,ghost,658,75,medium,5,6,0.6130268199233716,-0.10089399744572147,0
+noivern,Noivern,Flying/Dragon,flying,dragon,710,143,very fast,4,6,0.4674329501915709,-0.04086845466155814,0
+hippowdon,Hippowdon,Ground,ground,,700,67,slow,3,3,0.7337164750957854,-0.14495530012771385,0
+houndstone,Houndstone,Ghost,ghost,,663,88,medium,2,4,0.60727969348659,-0.10919540229885055,0
+krookodile,Krookodile,Ground/Dark,ground,dark,694,112,fast,6,6,0.5804597701149425,-0.12707535121328228,0
+palafin,Palafin,Water,water,,825,120,fast,2,4,0.5210727969348659,-0.10089399744572153,0
+feraligatr,Feraligatr,Water,water,,705,98,medium,2,4,0.4540229885057471,-0.0031928480204342913,0
+infernape,Infernape,Fire/Fighting,fire,fighting,709,128,very fast,4,6,0.4272030651340996,0.013409961685823757,0
+wyrdeer,Wyrdeer,Normal/Psychic,normal,psychic,700,85,medium,2,2,0.3045977011494253,0.15772669220945085,1
+dragalge,Dragalge,Poison/Dragon,poison,dragon,669,64,slow,4,7,0.5114942528735632,-0.09514687100893998,0
+espeon,Espeon,Psychic,psychic,,700,130,very fast,3,2,0.26053639846743293,0.16985951468710092,1
+manectric,Manectric,Electric,electric,,650,125,fast,1,3,0.49233716475095785,-0.05427841634738184,0
+chesnaught,Chesnaught,Grass/Fighting,grass,fighting,705,84,medium,6,6,0.5881226053639846,-0.14623243933588753,0
+conkeldurr,Conkeldurr,Fighting,fighting,,680,65,slow,3,3,0.41954022988505746,-0.024904214559386906,0
+glaceon,Glaceon,Ice,ice,,700,85,medium,4,1,0.3333333333333333,0.10089399744572158,1
+perrserker,Perrserker,Steel,steel,,615,70,slow,3,11,0.26053639846743293,0.01915708812260536,0
+salazzle,Salazzle,Poison/Fire,poison,fire,655,137,very fast,4,8,0.41954022988505746,-0.032567049808429116,0
+arboliva,Arboliva,Grass/Normal,grass,normal,685,59,slow,6,5,0.22796934865900384,0.1551724137931034,1
+mudsdale,Mudsdale,Ground,ground,,675,55,slow,3,3,0.49233716475095785,-0.024904214559387017,0
+decidueyehisui,Decidueye-Hisui,Grass/Fighting,grass,fighting,705,80,medium,6,6,0.49233716475095785,-0.11174968071519792,0
+cofagrigus,Cofagrigus,Ghost,ghost,,658,50,slow,2,4,0.36015325670498083,0.014048531289910682,0
+vileplume,Vileplume,Grass/Poison,grass,poison,665,70,slow,4,5,0.5421455938697318,-0.1692209450830141,0
+mrmime,Mr. Mime,Psychic/Fairy,psychic,fairy,635,110,fast,3,3,0.4118773946360153,-0.061941251596423996,0
+reuniclus,Reuniclus,Psychic,psychic,,665,50,slow,3,2,0.3793103448275862,-0.02681992337164746,0
+vaporeon,Vaporeon,Water,water,,700,85,medium,2,4,0.3505747126436782,0.022349936143039595,0
+wigglytuff,Wigglytuff,Normal/Fairy,normal,fairy,610,65,slow,2,4,0.27586206896551724,0.0038314176245210496,0
+rhyperior,Rhyperior,Ground/Rock,ground,rock,710,60,slow,6,6,0.5325670498084292,-0.11366538952745858,0
+persianalola,Persian-Alola,Dark,dark,,615,135,very fast,3,3,0.4329501915708812,-0.14048531289910599,0
+heracross,Heracross,Bug/Fighting,bug,fighting,675,105,fast,4,5,0.5057471264367817,-0.06641123882503197,0
+torterra,Torterra,Grass/Ground,grass,ground,700,76,medium,4,3,0.26053639846743293,0.0919540229885058,1
+aurorus,Aurorus,Rock/Ice,rock,ice,696,78,medium,6,4,0.32567049808429116,0.030651340996168674,1
+medicham,Medicham,Fighting/Psychic,fighting,psychic,585,100,medium,3,2,0.27586206896551724,0.09450830140485317,1
+machamp,Machamp,Fighting,fighting,,680,75,medium,3,3,0.31800766283524906,0.021711366538952726,0
+scolipede,Scolipede,Bug/Poison,bug,poison,660,132,very fast,4,5,0.4061302681992337,-0.07407407407407401,0
+typhlosion,Typhlosion,Fire,fire,,709,120,fast,3,6,0.3103448275862069,0.02171136653895278,0
+mrrime,Mr. Rime,Ice/Psychic,ice,psychic,695,90,medium,6,2,0.31800766283524906,0.006385696040868416,0
+glalie,Glalie,Ice,ice,,655,100,medium,4,1,0.22796934865900384,0.07215836526181355,1
+runerigus,Runerigus,Ground/Ghost,ground,ghost,658,50,slow,5,6,0.5114942528735632,-0.1602809706257982,0
+beedrill,Beedrill,Bug/Poison,bug,poison,570,95,medium,4,5,0.4540229885057471,-0.08620689655172414,0
+pikachu,Pikachu,Electric,electric,,495,110,fast,1,3,0.4272030651340996,-0.13090676883780333,0
+pidgeot,Pidgeot,Normal/Flying,normal,flying,654,121,fast,3,4,0.3505747126436782,-0.07343550446998726,0
+taurospaldeablaze,Tauros-Paldea-Blaze,Fighting/Fire,fighting,fire,665,120,fast,4,6,0.26053639846743293,0.04597701149425287,1
+hydrapple,Hydrapple,Grass/Dragon,grass,dragon,715,64,slow,6,4,0.29693486590038315,-0.0019157088122605526,0
+quaquaval,Quaquaval,Water/Fighting,water,fighting,705,105,fast,5,7,0.29118773946360155,0.017879948914431676,0
+banette,Banette,Ghost,ghost,,630,85,medium,2,4,0.19540229885057472,0.1251596424010217,1
+liepard,Liepard,Dark,dark,,621,126,very fast,3,3,0.29693486590038315,0.022349936143039595,0
+aromatisse,Aromatisse,Fairy,fairy,,637,49,slow,2,4,0.18582375478927204,0.09642401021711361,1
+taurospaldeaaqua,Tauros-Paldea-Aqua,Fighting/Water,fighting,water,665,120,fast,5,7,0.3793103448275862,-0.08939974457215832,0
+morpeko,Morpeko,Electric/Dark,electric,dark,611,117,fast,4,6,0.26053639846743293,0.01787994891443173,0
+slowking,Slowking,Water/Psychic,water,psychic,665,50,slow,5,6,0.22796934865900384,0.10408684546615579,1
+toxicroak,Toxicroak,Poison/Fighting,poison,fighting,665,105,fast,3,6,0.3045977011494253,-0.04406130268199232,0
+orthworm,Orthworm,Steel,steel,,655,85,medium,3,11,0.39080459770114945,-0.12899106002554284,0
+sharpedo,Sharpedo,Water/Dark,water,dark,635,115,fast,5,7,0.3333333333333333,-0.056194125159642394,0
+tyrantrum,Tyrantrum,Rock/Dragon,rock,dragon,696,91,medium,6,5,0.19540229885057472,0.02937420178799488,1
+zoroark,Zoroark,Dark,dark,,685,125,fast,3,3,0.3333333333333333,-0.05236270753512129,0
+garganacl,Garganacl,Rock,rock,,675,55,slow,5,4,0.2049808429118774,0.01468710089399744,0
+squawkabilly,Squawkabilly,Normal/Flying,normal,flying,592,112,fast,3,4,0.342911877394636,-0.1538952745849298,0
+squawkabillyyellow,Squawkabilly-Yellow,Normal/Flying,normal,flying,592,112,fast,3,4,0.0421455938697318,0.14048531289910604,1
+gogoat,Gogoat,Grass,grass,,706,88,medium,5,4,0.21264367816091953,-0.051724137931034475,0
+trevenant,Trevenant,Ghost/Grass,ghost,grass,649,76,medium,5,6,0.1743295019157088,0.056832694763729236,1
+victreebel,Victreebel,Grass/Poison,grass,poison,665,90,medium,4,5,0.31800766283524906,-0.07024265644955299,0
+mabosstiff,Mabosstiff,Dark,dark,,680,105,fast,3,3,0.10919540229885058,0.03895274584929756,1
+emboar,Emboar,Fire/Fighting,fire,fighting,703,85,medium,4,6,0.24521072796934865,-0.007662835249042127,0
+rampardos,Rampardos,Rock,rock,,670,78,medium,5,4,0.22796934865900384,-0.0019157088122605526,0
+goodra,Goodra,Dragon,dragon,,775,100,medium,3,4,0.22796934865900384,-0.00574712643678163,0
+florges,Florges,Fairy,fairy,,727,95,medium,2,4,0.1417624521072797,0.08939974457215835,1
+chimecho,Chimecho,Psychic,psychic,,630,85,medium,3,2,0.36015325670498083,-0.10600255427841632,0
+thievul,Thievul,Dark,dark,,630,110,fast,3,3,0.10919540229885058,0.03256704980842917,1
+pangoro,Pangoro,Fighting/Dark,fighting,dark,670,78,medium,3,4,0.1743295019157088,0.0261813537675607,1
+leafeon,Leafeon,Grass,grass,,700,115,fast,5,4,0.21264367816091953,0.02107279693486591,0
+slurpuff,Slurpuff,Fairy,fairy,,655,92,medium,2,4,0.1743295019157088,0.041507024265644926,1
+beartic,Beartic,Ice,ice,,680,70,slow,4,1,0.28544061302681994,-0.03767560664112393,0
+lycanroc,Lycanroc,Rock,rock,,662,132,very fast,5,4,0.12643678160919541,0.08939974457215832,1
+farfetchd,Farfetch’d,Normal/Flying,normal,flying,552,80,medium,3,4,0.1417624521072797,-0.0012771392081736832,0
+rotomfrost,Rotom-Frost,Electric/Ice,electric,ice,695,106,fast,4,3,0.09195402298850575,0.12005108556832697,1
+toucannon,Toucannon,Normal/Flying,normal,flying,660,80,medium,3,4,0.16091954022988506,0.030651340996168563,1
+musharna,Musharna,Psychic,psychic,,662,49,slow,3,2,0.1417624521072797,0.042145593869731796,1
+swalot,Swalot,Poison,poison,,642,75,medium,2,5,0.28544061302681994,-0.1807151979565773,0
+avalugghisui,Avalugg-Hisui,Ice/Rock,ice,rock,689,58,slow,6,4,0.09195402298850575,0.08173690932311625,1
+luxray,Luxray,Electric,electric,,698,90,medium,1,3,0.18582375478927204,-0.01596424010217115,0
+roserade,Roserade,Grass/Poison,grass,poison,690,110,fast,4,5,0.07662835249042145,0.08556832694763729,1
+bastiodon,Bastiodon,Rock/Steel,rock,steel,670,50,slow,3,9,0.16091954022988506,-0.005108556832694788,0
+falinks,Falinks,Fighting,fighting,,645,95,medium,3,3,0.19540229885057472,-0.03448275862068967,0
+rotommow,Rotom-Mow,Electric/Grass,electric,grass,695,106,fast,4,4,0.24521072796934865,-0.12515964240102173,0
+pinsir,Pinsir,Bug,bug,,675,105,fast,3,3,0.07662835249042145,0.0893997445721584,1
+polteageist,Polteageist,Ghost,ghost,,683,90,medium,2,4,0.05747126436781609,0.09323116219667944,1
+diggersby,Diggersby,Normal/Ground,normal,ground,598,98,medium,4,4,0.22796934865900384,-0.08492975734355043,0
+gourgeistsuper,Gourgeist-Super,Ghost/Grass,ghost,grass,669,74,medium,5,6,0.0421455938697318,0.09195402298850575,1
+dedenne,Dedenne,Electric/Fairy,electric,fairy,606,121,fast,2,6,0.05747126436781609,0.05236270753512133,1
+flareon,Flareon,Fire,fire,,700,85,medium,3,6,0.10919540229885058,0.03128991060025543,1
+barbaracle,Barbaracle,Rock/Water,rock,water,675,88,medium,4,5,0.36015325670498083,-0.21839080459770116,0
+emolga,Emolga,Electric/Flying,electric,flying,603,123,fast,2,6,0.1417624521072797,-0.02043422733077903,0
+decidueye,Decidueye,Grass/Ghost,grass,ghost,705,90,medium,5,6,0.12643678160919541,-0.005108556832694788,0
+arbok,Arbok,Poison,poison,,623,100,medium,2,5,0.07662835249042145,0.021711366538952767,0
+flapple,Flapple,Grass/Dragon,grass,dragon,660,90,medium,6,4,0.2049808429118774,-0.061941251596424024,0
+passimian,Passimian,Fighting,fighting,,665,100,medium,3,3,0.10919540229885058,-0.003192848020434222,0
+stunfisk,Stunfisk,Ground/Electric,ground,electric,646,52,slow,4,5,0.16091954022988506,-0.05747126436781606,0
+sandaconda,Sandaconda,Ground,ground,,685,91,medium,3,3,0.1532567049808429,-0.054916985951468725,0
+persian,Persian,Normal,normal,,615,135,very fast,1,1,0.028735632183908046,0.04661558109833972,1
+castform,Castform,Normal,normal,,595,90,medium,1,1,0.24521072796934865,-0.1839080459770115,0
+forretress,Forretress,Bug/Steel,bug,steel,640,60,slow,1,9,0.1743295019157088,-0.10153256704980844,0
+ariados,Ariados,Bug/Poison,bug,poison,575,60,slow,4,5,0.10919540229885058,-0.024904214559387003,0
+appletun,Appletun,Grass/Dragon,grass,dragon,660,50,slow,6,4,0.05747126436781609,0.012771392081736915,0
+lycanrocmidnight,Lycanroc-Midnight,Rock,rock,,662,102,fast,5,4,0.07662835249042145,-0.0025542784163473803,0
+qwilfish,Qwilfish,Water/Poison,water,poison,615,105,fast,3,8,0.009578544061302681,0.04150702426564495,1
+rotomfan,Rotom-Fan,Electric/Flying,electric,flying,695,106,fast,2,6,0.07662835249042145,0.005108556832694788,0
+avalugg,Avalugg,Ice,ice,,689,48,slow,4,1,0.009578544061302681,0.05427841634738188,1
+furfrou,Furfrou,Normal,normal,,647,122,fast,1,1,0.0421455938697318,0.005108556832694788,0
+tauros,Tauros,Normal,normal,,665,130,very fast,1,1,0.10919540229885058,-0.06704980842911876,0
+garbodor,Garbodor,Poison,poison,,649,95,medium,2,5,0.028735632183908046,0.015964240102171144,0
+rotom,Rotom,Electric/Ghost,electric,ghost,615,111,fast,3,7,0.09195402298850575,-0.043422733077905486,0
+stunfiskgalar,Stunfisk-Galar,Ground/Steel,ground,steel,646,52,slow,4,10,0.1417624521072797,-0.11494252873563222,0
+gourgeistsmall,Gourgeist-Small,Ghost/Grass,ghost,grass,669,119,fast,5,6,0.009578544061302681,0.02873563218390804,1
+simipour,Simipour,Water,water,,673,121,fast,2,4,0.05747126436781609,-0.031928480204342274,0
+gourgeistlarge,Gourgeist-Large,Ghost/Grass,ghost,grass,669,89,medium,5,6,0.009578544061302681,0.010855683269476361,0
+simisear,Simisear,Fire,fire,,673,121,fast,3,6,0.028735632183908046,-0.0070242656449552646,0
+gourgeist,Gourgeist,Ghost/Grass,ghost,grass,669,104,fast,5,6,0.27586206896551724,-0.2618135376756066,0
+watchog,Watchog,Normal,normal,,595,97,medium,1,1,0.05747126436781609,-0.052362707535121324,0
+samurott,Samurott,Water,water,,703,90,medium,2,4,0.009578544061302681,-0.0044699872286079485,0
+taurospaldeacombat,Tauros-Paldea-Combat,Fighting,fighting,,665,120,fast,3,3,0.028735632183908046,-0.018518518518518504,0
+simisage,Simisage,Grass,grass,,673,121,fast,5,4,0.009578544061302681,0.0019157088122605595,0

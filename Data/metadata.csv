@@ -1,0 +1,349 @@
+title,base_name,saved_name,types,abilities,weight,image_path,form,hp,atk,def,spa,spd,spe,total
+Rillaboom,Rillaboom,Rillaboom,Grass,Overgrow|Grassy Surge,198.4 lbs.,pokemon_champions_assets\pokemon\Rillaboom.png,,175,145,110,80,90,105,705
+Sneasler,Sneasler,Sneasler,Fighting/Poison,Pressure|Unburden|Poison Touch,94.8 lbs.,pokemon_champions_assets\pokemon\Sneasler.png,,155,150,80,60,100,140,685
+Incineroar,Incineroar,Incineroar,Fire/Dark,Blaze|Intimidate,183 lbs.,pokemon_champions_assets\pokemon\Incineroar.png,,170,135,110,100,110,80,705
+Salamence,Salamence,Salamence,Dragon/Flying,Intimidate|Moxie,226.2 lbs.,pokemon_champions_assets\pokemon\Salamence.png,,170,155,100,130,100,120,775
+Mega Salamence,Salamence,Mega Salamence,Dragon/Flying,Aerilate,248.2 lbs.,pokemon_champions_assets\pokemon\Mega Salamence.png,Mega,170,165,150,140,110,140,875
+Indeedee,Indeedee,Indeedee,Psychic/Normal,Inner Focus|Synchronize|Psychic Surge,61.7 lbs.,pokemon_champions_assets\pokemon\Indeedee.png,,135,85,75,125,115,115,650
+Indeedee [Female],Indeedee,Indeedee Female,Psychic/Normal,Own Tempo|Synchronize|Psychic Surge,61.7 lbs.,pokemon_champions_assets\pokemon\Indeedee Female.png,Female,145,75,85,115,125,105,650
+Garchomp,Garchomp,Garchomp,Dragon/Ground,Sand Veil|Rough Skin,209.4 lbs.,pokemon_champions_assets\pokemon\Garchomp.png,,183,150,115,100,105,122,775
+Mega Garchomp,Garchomp,Mega Garchomp,Dragon/Ground,Sand Force,209.4 lbs.,pokemon_champions_assets\pokemon\Mega Garchomp.png,Mega,183,190,135,140,115,112,875
+Mega Garchomp Z,Garchomp,Mega Garchomp Z,Dragon,Levitate,218.3 lbs.,pokemon_champions_assets\pokemon\Mega Garchomp Z.png,Mega Z,183,150,105,161,105,171,875
+Kingambit,Kingambit,Kingambit,Dark/Steel,Defiant|Supreme Overlord|Pressure,264.6 lbs.,pokemon_champions_assets\pokemon\Kingambit.png,,175,155,140,80,105,70,725
+Gholdengo,Gholdengo,Gholdengo,Steel/Ghost,Good as Gold,66.1 lbs.,pokemon_champions_assets\pokemon\Gholdengo.png,,162,80,115,153,111,104,725
+Basculegion [Female],Basculegion,Basculegion Female,Water/Ghost,Swift Swim|Adaptability|Mold Breaker,242.5 lbs.,pokemon_champions_assets\pokemon\Basculegion Female.png,Female,195,112,85,120,95,98,705
+Basculegion,Basculegion,Basculegion Male,Water/Ghost,Swift Swim|Adaptability|Mold Breaker,242.5 lbs.,pokemon_champions_assets\pokemon\Basculegion Male.png,Male,195,132,85,100,95,98,705
+Golisopod,Golisopod,Golisopod,Bug/Water,Emergency Exit,238.1 lbs.,pokemon_champions_assets\pokemon\Golisopod.png,,150,145,160,80,110,60,705
+Mega Golisopod,Golisopod,Mega Golisopod,Bug/Steel,Tough Claws,326.3 lbs.,pokemon_champions_assets\pokemon\Mega Golisopod.png,Mega,150,170,195,90,140,60,805
+Archaludon,Archaludon,Archaludon,Steel/Dragon,Stamina|Sturdy|Stalwart,132.3 lbs.,pokemon_champions_assets\pokemon\Archaludon.png,,165,125,150,145,85,105,775
+Pelipper,Pelipper,Pelipper,Water/Flying,Keen Eye|Drizzle|Rain Dish,61.7 lbs.,pokemon_champions_assets\pokemon\Pelipper.png,,135,70,120,115,90,85,615
+Raichu,Raichu,Raichu,Electric,Static|Lightning Rod,66.1 lbs.,pokemon_champions_assets\pokemon\Raichu.png,,135,110,75,110,100,130,660
+Raichu [Alolan Form],Raichu,Alolan Raichu,Electric/Psychic,Surge Surfer,46.3 lbs.,pokemon_champions_assets\pokemon\Alolan Raichu.png,Alolan,135,105,70,115,105,130,660
+Mega Raichu X,Raichu,Mega Raichu X,Electric,Electric Surge,83.8 lbs.,pokemon_champions_assets\pokemon\Mega Raichu X.png,Mega X,135,155,115,110,115,130,760
+Mega Raichu Y,Raichu,Mega Raichu Y,Electric,No Guard,57.3 lbs.,pokemon_champions_assets\pokemon\Mega Raichu Y.png,Mega Y,135,120,75,180,100,150,760
+Milotic,Milotic,Milotic,Water,Marvel Scale|Competitive|Cute Charm,357.1 lbs.,pokemon_champions_assets\pokemon\Milotic.png,,170,80,99,120,145,101,715
+Charizard,Charizard,Charizard,Fire/Flying,Blaze|Solar Power,199.5 lbs.,pokemon_champions_assets\pokemon\Charizard.png,,153,104,98,129,105,120,709
+Mega Charizard X,Charizard,Mega Charizard X,Fire/Dragon,Tough Claws,243.6 lbs.,pokemon_champions_assets\pokemon\Mega Charizard X.png,Mega X,153,150,131,150,105,120,809
+Mega Charizard Y,Charizard,Mega Charizard Y,Fire/Flying,Drought,221.6 lbs.,pokemon_champions_assets\pokemon\Mega Charizard Y.png,Mega Y,153,124,98,179,135,120,809
+Farigiraf,Farigiraf,Farigiraf,Normal/Psychic,Cud Chew|Armor Tail|Sap Sipper,352.7 lbs.,pokemon_champions_assets\pokemon\Farigiraf.png,,195,110,90,130,90,80,695
+Gardevoir,Gardevoir,Gardevoir,Psychic/Fairy,Synchronize|Trace|Telepathy,106.7 lbs.,pokemon_champions_assets\pokemon\Gardevoir.png,,143,85,85,145,135,100,693
+Mega Gardevoir,Gardevoir,Mega Gardevoir,Psychic/Fairy,Pixilate,106.7 lbs.,pokemon_champions_assets\pokemon\Mega Gardevoir.png,Mega,143,105,85,185,155,120,793
+Sylveon,Sylveon,Sylveon,Fairy,Cute Charm|Pixilate,51.8 lbs.,pokemon_champions_assets\pokemon\Sylveon.png,,170,85,85,130,150,80,700
+Tyranitar,Tyranitar,Tyranitar,Rock/Dark,Sand Stream|Unnerve,445.3 lbs.,pokemon_champions_assets\pokemon\Tyranitar.png,,175,154,130,115,120,81,775
+Mega Tyranitar,Tyranitar,Mega Tyranitar,Rock/Dark,Sand Stream,562.2 lbs.,pokemon_champions_assets\pokemon\Mega Tyranitar.png,Mega,175,184,170,115,140,91,875
+Whimsicott,Whimsicott,Whimsicott,Grass/Fairy,Prankster|Infiltrator|Chlorophyll,14.6 lbs.,pokemon_champions_assets\pokemon\Whimsicott.png,,135,87,105,97,95,136,655
+Arcanine,Arcanine,Arcanine,Fire,Intimidate|Flash Fire|Justified,341.7 lbs.,pokemon_champions_assets\pokemon\Arcanine.png,,165,130,100,120,100,115,730
+Arcanine [Hisuian Form],Arcanine,Hisuian Arcanine,Fire/Rock,Intimidate|Flash Fire|Rock Head,370.4 lbs.,pokemon_champions_assets\pokemon\Hisuian Arcanine.png,Hisuian,170,135,100,115,100,110,730
+Staraptor,Staraptor,Staraptor,Normal/Flying,Intimidate|Reckless,54.9 lbs.,pokemon_champions_assets\pokemon\Staraptor.png,,160,140,90,70,80,120,660
+Mega Staraptor,Staraptor,Mega Staraptor,Fighting/Flying,Contrary,110.2 lbs.,pokemon_champions_assets\pokemon\Mega Staraptor.png,Mega,160,160,120,80,110,130,760
+Armarouge,Armarouge,Armarouge,Fire/Psychic,Flash Fire|Weak Armor,187.4 lbs.,pokemon_champions_assets\pokemon\Armarouge.png,,160,80,120,145,100,95,700
+Volcarona,Volcarona,Volcarona,Bug/Fire,Flame Body|Swarm,101.4 lbs.,pokemon_champions_assets\pokemon\Volcarona.png,,160,80,85,155,125,120,725
+Sinistcha,Sinistcha,Sinistcha,Grass/Ghost,Hospitality|Heatproof,4.9 lbs.,pokemon_champions_assets\pokemon\Sinistcha.png,,146,80,126,141,100,90,683
+Metagross,Metagross,Metagross,Steel/Psychic,Clear Body|Light Metal,1212.5 lbs.,pokemon_champions_assets\pokemon\Metagross.png,,155,155,150,115,110,90,775
+Mega Metagross,Metagross,Mega Metagross,Steel/Psychic,Tough Claws,2078.7 lbs.,pokemon_champions_assets\pokemon\Mega Metagross.png,Mega,155,165,170,125,130,130,875
+Torkoal,Torkoal,Torkoal,Fire,White Smoke|Drought|Shell Armor,177.3 lbs.,pokemon_champions_assets\pokemon\Torkoal.png,,145,105,160,105,90,40,645
+Excadrill,Excadrill,Excadrill,Ground/Steel,Sand Rush|Sand Force|Mold Breaker,89.1 lbs.,pokemon_champions_assets\pokemon\Excadrill.png,,185,155,80,70,85,108,683
+Mega Excadrill,Excadrill,Mega Excadrill,Ground/Steel,Piercing Drill,132.3 lbs.,pokemon_champions_assets\pokemon\Mega Excadrill.png,Mega,185,185,120,85,85,123,783
+Politoed,Politoed,Politoed,Water,Water Absorb|Damp|Drizzle,74.7 lbs.,pokemon_champions_assets\pokemon\Politoed.png,,165,95,95,110,120,90,675
+Floette,Floette,Floette,Fairy,Flower Veil|Symbiosis,2 lbs.,pokemon_champions_assets\pokemon\Floette.png,,149,85,87,145,148,112,726
+Mega Floette,Floette,Mega Floette,Fairy,Fairy Aura,222.2 lbs.,pokemon_champions_assets\pokemon\Mega Floette.png,Mega,149,105,107,175,168,122,826
+Grimmsnarl,Grimmsnarl,Grimmsnarl,Dark/Fairy,Prankster|Frisk|Pickpocket,134.5 lbs.,pokemon_champions_assets\pokemon\Grimmsnarl.png,,170,140,85,115,95,80,685
+Swampert,Swampert,Swampert,Water/Ground,Torrent|Damp,180.6 lbs.,pokemon_champions_assets\pokemon\Swampert.png,,175,130,110,105,110,80,710
+Mega Swampert,Swampert,Mega Swampert,Water/Ground,Swift Swim,224.9 lbs.,pokemon_champions_assets\pokemon\Mega Swampert.png,Mega,175,170,130,115,130,90,810
+Lucario,Lucario,Lucario,Fighting/Steel,Steadfast|Inner Focus|Justified,119 lbs.,pokemon_champions_assets\pokemon\Lucario.png,,145,130,90,135,90,110,700
+Mega Lucario,Lucario,Mega Lucario,Fighting/Steel,Adaptability,126.8 lbs.,pokemon_champions_assets\pokemon\Mega Lucario.png,Mega,145,165,108,160,90,132,800
+Mega Lucario Z,Lucario,Mega Lucario Z,Fighting/Steel,Aura Guard,108.9 lbs.,pokemon_champions_assets\pokemon\Mega Lucario Z.png,Mega Z,145,120,90,184,90,171,800
+Froslass,Froslass,Froslass,Ice/Ghost,Snow Cloak|Cursed Body,58.6 lbs.,pokemon_champions_assets\pokemon\Froslass.png,,145,100,90,100,90,130,655
+Mega Froslass,Froslass,Mega Froslass,Ice/Ghost,Snow Warning,65.3 lbs.,pokemon_champions_assets\pokemon\Mega Froslass.png,Mega,145,100,90,160,120,140,755
+Gengar,Gengar,Gengar,Ghost/Poison,Cursed Body,89.3 lbs.,pokemon_champions_assets\pokemon\Gengar.png,,135,85,80,150,95,130,675
+Mega Gengar,Gengar,Mega Gengar,Ghost/Poison,Shadow Tag,89.3 lbs.,pokemon_champions_assets\pokemon\Mega Gengar.png,Mega,135,85,100,190,115,150,775
+Dragonite,Dragonite,Dragonite,Dragon/Flying,Inner Focus|Multiscale,463 lbs.,pokemon_champions_assets\pokemon\Dragonite.png,,166,154,115,120,120,100,775
+Mega Dragonite,Dragonite,Mega Dragonite,Dragon/Flying,Multiscale,639.3 lbs.,pokemon_champions_assets\pokemon\Mega Dragonite.png,Mega,166,144,135,165,145,120,875
+Ninetales,Ninetales,Ninetales,Fire,Flash Fire|Drought,43.9 lbs.,pokemon_champions_assets\pokemon\Ninetales.png,,148,96,95,101,120,120,680
+Ninetales [Alolan Form],Ninetales,Alolan Ninetales,Ice/Fairy,Snow Cloak|Snow Warning,43.9 lbs.,pokemon_champions_assets\pokemon\Alolan Ninetales.png,Alolan,148,87,95,101,120,129,680
+Venusaur,Venusaur,Venusaur,Grass/Poison,Overgrow|Chlorophyll,220.5 lbs.,pokemon_champions_assets\pokemon\Venusaur.png,,155,102,103,120,120,100,700
+Mega Venusaur,Venusaur,Mega Venusaur,Grass/Poison,Thick Fat,342.8 lbs.,pokemon_champions_assets\pokemon\Mega Venusaur.png,Mega,155,120,143,142,140,100,800
+Baxcalibur,Baxcalibur,Baxcalibur,Dragon/Ice,Thermal Exchange|Ice Body,463 lbs.,pokemon_champions_assets\pokemon\Baxcalibur.png,,190,165,112,95,106,107,775
+Mega Baxcalibur,Baxcalibur,Mega Baxcalibur,Dragon/Ice,Thermal Exchange,694.5 lbs.,pokemon_champions_assets\pokemon\Mega Baxcalibur.png,Mega,190,195,137,125,121,107,875
+Primarina,Primarina,Primarina,Water/Fairy,Torrent|Liquid Voice,97 lbs.,pokemon_champions_assets\pokemon\Primarina.png,,155,94,94,146,136,80,705
+Sableye,Sableye,Sableye,Dark/Ghost,Keen Eye|Stall|Prankster,24.3 lbs.,pokemon_champions_assets\pokemon\Sableye.png,,125,95,95,85,85,70,555
+Mega Sableye,Sableye,Mega Sableye,Dark/Ghost,Magic Bounce,354.9 lbs.,pokemon_champions_assets\pokemon\Mega Sableye.png,Mega,125,105,145,105,135,40,655
+Aerodactyl,Aerodactyl,Aerodactyl,Rock/Flying,Rock Head|Pressure|Unnerve,130.1 lbs.,pokemon_champions_assets\pokemon\Aerodactyl.png,,155,125,85,80,95,150,690
+Mega Aerodactyl,Aerodactyl,Mega Aerodactyl,Rock/Flying,Tough Claws,174.2 lbs.,pokemon_champions_assets\pokemon\Mega Aerodactyl.png,Mega,155,155,105,90,115,170,790
+Glimmora,Glimmora,Glimmora,Rock/Poison,Toxic Debris|Corrosion,99.2 lbs.,pokemon_champions_assets\pokemon\Glimmora.png,,158,75,110,150,101,106,700
+Mega Glimmora,Glimmora,Mega Glimmora,Rock/Poison,Adaptability,169.8 lbs.,pokemon_champions_assets\pokemon\Mega Glimmora.png,Mega,158,110,125,170,116,121,800
+Corviknight,Corviknight,Corviknight,Flying/Steel,Pressure|Unnerve|Mirror Armor,165.3 lbs.,pokemon_champions_assets\pokemon\Corviknight.png,,173,107,125,73,105,87,670
+Delphox,Delphox,Delphox,Fire/Psychic,Blaze|Magician,86 lbs.,pokemon_champions_assets\pokemon\Delphox.png,,150,89,92,134,120,124,709
+Mega Delphox,Delphox,Mega Delphox,Fire/Psychic,Levitate,86 lbs.,pokemon_champions_assets\pokemon\Mega Delphox.png,Mega,150,89,92,179,145,154,809
+Annihilape,Annihilape,Annihilape,Fighting/Ghost,Vital Spirit|Inner Focus|Defiant,123.5 lbs.,pokemon_champions_assets\pokemon\Annihilape.png,,185,135,100,70,110,110,710
+Blastoise,Blastoise,Blastoise,Water,Torrent|Rain Dish,188.5 lbs.,pokemon_champions_assets\pokemon\Blastoise.png,,154,103,120,105,125,98,705
+Mega Blastoise,Blastoise,Mega Blastoise,Water,Mega Launcher,222.9 lbs.,pokemon_champions_assets\pokemon\Mega Blastoise.png,Mega,154,123,140,155,135,98,805
+Pawmot,Pawmot,Pawmot,Electric/Fighting,Volt Absorb|Natural Cure|Iron Fist,90.4 lbs.,pokemon_champions_assets\pokemon\Pawmot.png,,145,135,90,90,80,125,665
+Hatterene,Hatterene,Hatterene,Psychic/Fairy,Healer|Anticipation|Magic Bounce,11.2 lbs.,pokemon_champions_assets\pokemon\Hatterene.png,,132,110,115,156,123,49,685
+Dragapult,Dragapult,Dragapult,Dragon/Ghost,Clear Body|Infiltrator|Cursed Body,110.2 lbs.,pokemon_champions_assets\pokemon\Dragapult.png,,163,140,95,120,95,162,775
+Maushold,Maushold,Maushold,Normal,Friend Guard|Cheek Pouch|Technician,5.1 lbs.,pokemon_champions_assets\pokemon\Maushold.png,,149,95,90,85,95,131,645
+Kommo-o,Kommo-o,Kommo-o,Dragon/Fighting,Bulletproof|Soundproof|Overcoat,172.4 lbs.,pokemon_champions_assets\pokemon\Kommo-o.png,,150,130,145,120,125,105,775
+Absol,Absol,Absol,Dark,Pressure|Super Luck|Justified,103.6 lbs.,pokemon_champions_assets\pokemon\Absol.png,,140,150,80,95,80,95,640
+Mega Absol,Absol,Mega Absol,Dark,Magic Bounce,108 lbs.,pokemon_champions_assets\pokemon\Mega Absol.png,Mega,140,170,80,135,80,135,740
+Mega Absol Z,Absol,Mega Absol Z,Dark/Ghost,Sharpness,108 lbs.,pokemon_champions_assets\pokemon\Mega Absol Z.png,Mega Z,140,174,80,95,80,171,740
+Talonflame,Talonflame,Talonflame,Fire/Flying,Flame Body|Gale Wings,54 lbs.,pokemon_champions_assets\pokemon\Talonflame.png,,153,101,91,94,89,146,674
+Ceruledge,Ceruledge,Ceruledge,Fire/Ghost,Flash Fire|Weak Armor,136.7 lbs.,pokemon_champions_assets\pokemon\Ceruledge.png,,150,145,100,80,120,105,700
+Camerupt,Camerupt,Camerupt,Fire/Ground,Magma Armor|Solid Rock|Anger Point,485 lbs.,pokemon_champions_assets\pokemon\Camerupt.png,,145,120,90,125,95,60,635
+Mega Camerupt,Camerupt,Mega Camerupt,Fire/Ground,Sheer Force,706.6 lbs.,pokemon_champions_assets\pokemon\Mega Camerupt.png,Mega,145,140,120,165,125,40,735
+Hydreigon,Hydreigon,Hydreigon,Dark/Dragon,Levitate,352.7 lbs.,pokemon_champions_assets\pokemon\Hydreigon.png,,167,125,110,145,110,118,775
+Blaziken,Blaziken,Blaziken,Fire/Fighting,Blaze|Speed Boost,114.6 lbs.,pokemon_champions_assets\pokemon\Blaziken.png,,155,140,90,130,90,100,705
+Mega Blaziken,Blaziken,Mega Blaziken,Fire/Fighting,Speed Boost,114.6 lbs.,pokemon_champions_assets\pokemon\Mega Blaziken.png,Mega,155,180,100,150,100,120,805
+Typhlosion,Typhlosion,Typhlosion,Fire,Blaze|Flash Fire,175.3 lbs.,pokemon_champions_assets\pokemon\Typhlosion.png,,153,104,98,129,105,120,709
+Typhlosion [Hisuian Form],Typhlosion,Hisuian Typhlosion,Fire/Ghost,Blaze|Frisk,153.9 lbs.,pokemon_champions_assets\pokemon\Hisuian Typhlosion.png,Hisuian,148,104,98,139,105,115,709
+Mawile,Mawile,Mawile,Steel/Fairy,Hyper Cutter|Intimidate|Sheer Force,25.4 lbs.,pokemon_champions_assets\pokemon\Mawile.png,,125,105,105,75,75,70,555
+Mega Mawile,Mawile,Mega Mawile,Steel/Fairy,Huge Power,51.8 lbs.,pokemon_champions_assets\pokemon\Mega Mawile.png,Mega,125,125,145,75,115,70,655
+Inteleon,Inteleon,Inteleon,Water,Torrent|Sniper,99.6 lbs.,pokemon_champions_assets\pokemon\Inteleon.png,,145,105,85,145,85,140,705
+Gallade,Gallade,Gallade,Psychic/Fighting,Steadfast|Sharpness|Justified,114.6 lbs.,pokemon_champions_assets\pokemon\Gallade.png,,143,145,85,85,135,100,693
+Mega Gallade,Gallade,Mega Gallade,Psychic/Fighting,Inner Focus,124.3 lbs.,pokemon_champions_assets\pokemon\Mega Gallade.png,Mega,143,185,115,85,135,130,793
+Zoroark,Zoroark,Zoroark,Dark,Illusion,178.8 lbs.,pokemon_champions_assets\pokemon\Zoroark.png,,135,125,80,140,80,125,685
+Zoroark [Hisuian Form],Zoroark,Hisuian Zoroark,Normal/Ghost,Illusion,160.9 lbs.,pokemon_champions_assets\pokemon\Hisuian Zoroark.png,Hisuian,130,120,80,145,80,130,685
+Meowscarada,Meowscarada,Meowscarada,Grass/Dark,Overgrow|Protean,68.8 lbs.,pokemon_champions_assets\pokemon\Meowscarada.png,,151,130,90,101,90,143,705
+Vivillon,Vivillon,Vivillon Icy Snow Pattern,Bug/Flying,Shield Dust|Compound Eyes|Friend Guard,37.5 lbs.,pokemon_champions_assets\pokemon\Vivillon Icy Snow Pattern.png,Icy Snow Pattern,155,72,70,110,70,109,586
+Sirfetch'd,Sirfetch'd,Sirfetch'd,Fighting,Steadfast|Scrappy,257.9 lbs.,pokemon_champions_assets\pokemon\Sirfetch'd.png,,137,155,115,88,102,85,682
+Tsareena,Tsareena,Tsareena,Grass,Leaf Guard|Queenly Majesty|Sweet Veil,47.2 lbs.,pokemon_champions_assets\pokemon\Tsareena.png,,147,140,118,70,118,92,685
+Espathra,Espathra,Espathra,Psychic,Opportunist|Frisk|Speed Boost,198.4 lbs.,pokemon_champions_assets\pokemon\Espathra.png,,170,80,80,121,80,125,656
+Rotom [Wash Rotom],Rotom,Rotom Wash,Electric/Water,Levitate,,pokemon_champions_assets\pokemon\Rotom Wash.png,Wash,125,85,127,125,127,106,695
+Rotom,Rotom,Rotom,Electric/Ghost,Levitate,,pokemon_champions_assets\pokemon\Rotom.png,,125,70,97,115,97,111,615
+Rotom [Fan Rotom],Rotom,Rotom Fan,Electric/Flying,Levitate,,pokemon_champions_assets\pokemon\Rotom Fan.png,Fan,125,85,127,125,127,106,695
+Rotom [Frost Rotom],Rotom,Rotom Frost,Electric/Ice,Levitate,,pokemon_champions_assets\pokemon\Rotom Frost.png,Frost,125,85,127,125,127,106,695
+Rotom [Heat Rotom],Rotom,Rotom Heat,Electric/Fire,Levitate,,pokemon_champions_assets\pokemon\Rotom Heat.png,Heat,125,85,127,125,127,106,695
+Rotom [Mow Rotom],Rotom,Rotom Mow,Electric/Grass,Levitate,,pokemon_champions_assets\pokemon\Rotom Mow.png,Mow,125,85,127,125,127,106,695
+Alakazam,Alakazam,Alakazam,Psychic,Synchronize|Inner Focus|Magic Guard,105.8 lbs.,pokemon_champions_assets\pokemon\Alakazam.png,,130,70,65,155,115,140,675
+Mega Alakazam,Alakazam,Mega Alakazam,Psychic,Trace,105.8 lbs.,pokemon_champions_assets\pokemon\Mega Alakazam.png,Mega,130,70,85,195,125,170,775
+Kleavor,Kleavor,Kleavor,Bug/Rock,Swarm|Sheer Force|Sharpness,196.2 lbs.,pokemon_champions_assets\pokemon\Kleavor.png,,145,155,115,65,90,105,675
+Mimikyu,Mimikyu,Mimikyu,Ghost/Fairy,Disguise,1.5 lbs.,pokemon_champions_assets\pokemon\Mimikyu.png,,130,110,100,70,125,116,651
+Empoleon,Empoleon,Empoleon,Water/Steel,Torrent|Competitive,186.3 lbs.,pokemon_champions_assets\pokemon\Empoleon.png,,159,106,108,131,121,80,705
+Weavile,Weavile,Weavile,Dark/Ice,Pressure|Pickpocket,75 lbs.,pokemon_champions_assets\pokemon\Weavile.png,,145,140,85,65,105,145,685
+Grapploct,Grapploct,Grapploct,Fighting,Limber|Technician,86 lbs.,pokemon_champions_assets\pokemon\Grapploct.png,,155,138,110,90,100,62,655
+Malamar,Malamar,Malamar,Dark/Psychic,Contrary|Suction Cups|Infiltrator,103.6 lbs.,pokemon_champions_assets\pokemon\Malamar.png,,161,112,108,88,95,93,657
+Mega Malamar,Malamar,Mega Malamar,Dark/Psychic,Contrary,153.9 lbs.,pokemon_champions_assets\pokemon\Mega Malamar.png,Mega,161,122,108,118,140,108,757
+Chandelure,Chandelure,Chandelure,Ghost/Fire,Flash Fire|Flame Body|Infiltrator,75.6 lbs.,pokemon_champions_assets\pokemon\Chandelure.png,,135,75,110,165,110,100,695
+Mega Chandelure,Chandelure,Mega Chandelure,Ghost/Fire,Infiltrator,153.4 lbs.,pokemon_champions_assets\pokemon\Mega Chandelure.png,Mega,135,95,130,195,130,110,795
+Scizor,Scizor,Scizor,Bug/Steel,Swarm|Technician|Light Metal,260.1 lbs.,pokemon_champions_assets\pokemon\Scizor.png,,145,150,120,75,100,85,675
+Mega Scizor,Scizor,Mega Scizor,Bug/Steel,Technician,275.6 lbs.,pokemon_champions_assets\pokemon\Mega Scizor.png,Mega,145,170,160,85,120,95,775
+Scovillain,Scovillain,Scovillain,Grass/Fire,Chlorophyll|Insomnia|Moody,33.1 lbs.,pokemon_champions_assets\pokemon\Scovillain.png,,140,128,85,128,85,95,661
+Mega Scovillain,Scovillain,Mega Scovillain,Grass/Fire,Spicy Spray,48.5 lbs.,pokemon_champions_assets\pokemon\Mega Scovillain.png,Mega,140,158,105,158,105,95,761
+Pincurchin,Pincurchin,Pincurchin,Electric,Lightning Rod|Electric Surge,2.2 lbs.,pokemon_champions_assets\pokemon\Pincurchin.png,,123,121,115,111,105,35,610
+Aegislash [Blade Forme],Aegislash,Aegislash Blade Forme,Steel/Ghost,Stance Change,116.8 lbs.,pokemon_champions_assets\pokemon\Aegislash Blade Forme.png,Blade Forme,135,160,70,160,70,80,675
+Aegislash,Aegislash,Aegislash Shield Forme,Steel/Ghost,Stance Change,116.8 lbs.,pokemon_champions_assets\pokemon\Aegislash Shield Forme.png,Shield Forme,135,70,160,70,160,80,675
+Clefable,Clefable,Clefable,Fairy,Cute Charm|Magic Guard|Unaware,88.2 lbs.,pokemon_champions_assets\pokemon\Clefable.png,,170,90,93,115,110,80,658
+Mega Clefable,Clefable,Mega Clefable,Fairy/Flying,Magic Bounce,93.3 lbs.,pokemon_champions_assets\pokemon\Mega Clefable.png,Mega,170,100,113,155,130,90,758
+Kangaskhan,Kangaskhan,Kangaskhan,Normal,Early Bird|Scrappy|Inner Focus,176.4 lbs.,pokemon_champions_assets\pokemon\Kangaskhan.png,,180,115,100,60,100,110,665
+Mega Kangaskhan,Kangaskhan,Mega Kangaskhan,Normal,Parental Bond,220.5 lbs.,pokemon_champions_assets\pokemon\Mega Kangaskhan.png,Mega,180,145,120,80,120,120,765
+Toxapex,Toxapex,Toxapex,Poison/Water,Merciless|Limber|Regenerator,32 lbs.,pokemon_champions_assets\pokemon\Toxapex.png,,125,83,172,73,162,55,670
+Cinderace,Cinderace,Cinderace,Fire,Blaze|Libero,72.8 lbs.,pokemon_champions_assets\pokemon\Cinderace.png,,155,136,95,85,95,139,705
+Goodra,Goodra,Goodra,Dragon,Sap Sipper|Hydration|Gooey,331.8 lbs.,pokemon_champions_assets\pokemon\Goodra.png,,165,120,90,130,170,100,775
+Goodra [Hisuian Form],Goodra,Hisuian Goodra,Steel/Dragon,Sap Sipper|Shell Armor|Gooey,736.6 lbs.,pokemon_champions_assets\pokemon\Hisuian Goodra.png,Hisuian,155,120,120,130,170,80,775
+Toxtricity,Toxtricity,Toxtricity,Electric/Poison,Punk Rock|Plus|Technician,88.2 lbs.,pokemon_champions_assets\pokemon\Toxtricity.png,,150,118,90,134,90,95,677
+Toxtricity [Low Key Form],Toxtricity,Toxtricity Low Key Form,Electric/Poison,Punk Rock|Minus|Technician,88.2 lbs.,pokemon_champions_assets\pokemon\Toxtricity Low Key Form.png,Low Key Form,150,118,90,134,90,95,677
+Meganium,Meganium,Meganium,Grass,Overgrow|Leaf Guard,221.6 lbs.,pokemon_champions_assets\pokemon\Meganium.png,,155,102,120,103,120,100,700
+Mega Meganium,Meganium,Mega Meganium,Grass/Fairy,Mega Sol,443.1 lbs.,pokemon_champions_assets\pokemon\Mega Meganium.png,Mega,155,112,135,163,135,100,800
+Greninja,Greninja,Greninja,Water/Dark,Torrent|Protean,88.2 lbs.,pokemon_champions_assets\pokemon\Greninja.png,,147,115,87,123,91,142,705
+Greninja [Battle Bond],Greninja,Greninja Battle Bond,Water/Dark,Battle Bond,88.2 lbs.,pokemon_champions_assets\pokemon\Greninja Battle Bond.png,Battle Bond,147,115,87,123,91,142,705
+Mega Greninja,Greninja,Mega Greninja,Water/Dark,Protean,88.2 lbs.,pokemon_champions_assets\pokemon\Mega Greninja.png,Mega,147,145,97,153,101,162,805
+Oranguru,Oranguru,Oranguru,Normal/Psychic,Inner Focus|Telepathy|Symbiosis,167.6 lbs.,pokemon_champions_assets\pokemon\Oranguru.png,,165,80,100,110,130,80,665
+Gyarados,Gyarados,Gyarados,Water/Flying,Intimidate|Moxie,518.1 lbs.,pokemon_champions_assets\pokemon\Gyarados.png,,170,145,99,80,120,101,715
+Mega Gyarados,Gyarados,Mega Gyarados,Water/Dark,Mold Breaker,672.4 lbs.,pokemon_champions_assets\pokemon\Mega Gyarados.png,Mega,170,175,129,90,150,101,815
+Snorlax,Snorlax,Snorlax,Normal,Immunity|Thick Fat|Gluttony,1014.1 lbs.,pokemon_champions_assets\pokemon\Snorlax.png,,235,130,85,85,130,50,715
+Meowstic,Meowstic,Meowstic,Psychic,Keen Eye|Infiltrator|Prankster,18.7 lbs.,pokemon_champions_assets\pokemon\Meowstic.png,,149,68,96,103,101,124,641
+Mega Meowstic,Meowstic,Mega Meowstic,Psychic,Trace,22.3 lbs.,pokemon_champions_assets\pokemon\Mega Meowstic.png,Mega,149,68,96,163,121,144,741
+Meowstic [Female],Meowstic,Meowstic Female,Psychic,Keen Eye|Infiltrator|Competitive,18.7 lbs.,pokemon_champions_assets\pokemon\Meowstic Female.png,Female,149,68,96,103,101,124,641
+Overqwil,Overqwil,Overqwil,Dark/Poison,Poison Point|Swift Swim|Intimidate,133.4 lbs.,pokemon_champions_assets\pokemon\Overqwil.png,,160,135,115,85,85,105,685
+Samurott,Samurott,Samurott,Water,Torrent|Shell Armor,208.6 lbs.,pokemon_champions_assets\pokemon\Samurott.png,,170,120,105,128,90,90,703
+Samurott [Hisuian Form],Samurott,Hisuian Samurott,Water/Dark,Torrent|Sharpness,128.3 lbs.,pokemon_champions_assets\pokemon\Hisuian Samurott.png,Hisuian,165,128,100,120,85,105,703
+Mamoswine,Mamoswine,Mamoswine,Ice/Ground,Oblivious|Snow Cloak|Thick Fat,641.5 lbs.,pokemon_champions_assets\pokemon\Mamoswine.png,,185,150,100,90,80,100,705
+Bellibolt,Bellibolt,Bellibolt,Electric,Electromorphosis|Static|Damp,249.1 lbs.,pokemon_champions_assets\pokemon\Bellibolt.png,,184,84,111,123,103,65,670
+Altaria,Altaria,Altaria,Dragon/Flying,Natural Cure|Cloud Nine,45.4 lbs.,pokemon_champions_assets\pokemon\Altaria.png,,150,90,110,90,125,100,665
+Mega Altaria,Altaria,Mega Altaria,Dragon/Fairy,Pixilate,45.4 lbs.,pokemon_champions_assets\pokemon\Mega Altaria.png,Mega,150,130,130,130,125,100,765
+Sceptile,Sceptile,Sceptile,Grass,Overgrow|Unburden,115.1 lbs.,pokemon_champions_assets\pokemon\Sceptile.png,,145,105,85,125,105,140,705
+Mega Sceptile,Sceptile,Mega Sceptile,Grass/Dragon,Lightning Rod,121.7 lbs.,pokemon_champions_assets\pokemon\Mega Sceptile.png,Mega,145,130,95,165,105,165,805
+Scrafty,Scrafty,Scrafty,Dark/Fighting,Shed Skin|Moxie|Intimidate,66.1 lbs.,pokemon_champions_assets\pokemon\Scrafty.png,,140,110,135,65,135,78,663
+Mega Scrafty,Scrafty,Mega Scrafty,Dark/Fighting,Intimidate,68.3 lbs.,pokemon_champions_assets\pokemon\Mega Scrafty.png,Mega,140,150,155,75,155,88,763
+Lopunny,Lopunny,Lopunny,Normal,Cute Charm|Klutz|Limber,73.4 lbs.,pokemon_champions_assets\pokemon\Lopunny.png,,140,96,104,74,116,125,655
+Mega Lopunny,Lopunny,Mega Lopunny,Normal/Fighting,Scrappy,62.4 lbs.,pokemon_champions_assets\pokemon\Mega Lopunny.png,Mega,140,156,114,74,116,155,755
+Araquanid,Araquanid,Araquanid,Water/Bug,Water Bubble|Water Absorb,180.8 lbs.,pokemon_champions_assets\pokemon\Araquanid.png,,143,90,112,70,152,62,629
+Pyroar,Pyroar,Pyroar,Fire/Normal,Rivalry|Unnerve|Moxie,179.7 lbs.,pokemon_champions_assets\pokemon\Pyroar.png,,161,88,92,129,86,126,682
+Mega Pyroar,Pyroar,Mega Pyroar,Fire/Normal,Fire Mane,205.7 lbs.,pokemon_champions_assets\pokemon\Mega Pyroar.png,Mega,161,108,112,149,106,146,782
+Drampa,Drampa,Drampa,Normal/Dragon,Berserk|Sap Sipper|Cloud Nine,407.9 lbs.,pokemon_champions_assets\pokemon\Drampa.png,,153,80,105,155,111,56,660
+Mega Drampa,Drampa,Mega Drampa,Normal/Dragon,Berserk,530.2 lbs.,pokemon_champions_assets\pokemon\Mega Drampa.png,Mega,153,105,130,180,136,56,760
+Tinkaton,Tinkaton,Tinkaton,Fairy/Steel,Mold Breaker|Own Tempo|Pickpocket,248.7 lbs.,pokemon_champions_assets\pokemon\Tinkaton.png,,160,95,97,90,125,114,681
+Gliscor,Gliscor,Gliscor,Ground/Flying,Hyper Cutter|Sand Veil|Poison Heal,93.7 lbs.,pokemon_champions_assets\pokemon\Gliscor.png,,150,115,145,65,95,115,685
+Klefki,Klefki,Klefki,Steel/Fairy,Prankster|Magician,6.6 lbs.,pokemon_champions_assets\pokemon\Klefki.png,,132,100,111,100,107,95,645
+Lycanroc,Lycanroc,Lycanroc,Rock,Keen Eye|Sand Rush|Steadfast,55.1 lbs.,pokemon_champions_assets\pokemon\Lycanroc.png,,150,135,85,75,85,132,662
+Lycanroc [Dusk Form],Lycanroc,Lycanroc Dusk Form,Rock,Tough Claws,55.1 lbs.,pokemon_champions_assets\pokemon\Lycanroc Dusk Form.png,Dusk Form,150,137,85,75,85,130,662
+Lycanroc [Midnight Form],Lycanroc,Lycanroc Midnight Form,Rock,Keen Eye|Vital Spirit|No Guard,55.1 lbs.,pokemon_champions_assets\pokemon\Lycanroc Midnight Form.png,Midnight Form,160,135,95,75,95,102,662
+Starmie,Starmie,Starmie,Water/Psychic,Illuminate|Natural Cure|Analytic,176.4 lbs.,pokemon_champions_assets\pokemon\Starmie.png,,135,95,105,120,105,135,695
+Mega Starmie,Starmie,Mega Starmie,Water/Psychic,Huge Power,176.4 lbs.,pokemon_champions_assets\pokemon\Mega Starmie.png,Mega,135,120,125,150,125,140,795
+Vanilluxe,Vanilluxe,Vanilluxe,Ice,Ice Body|Snow Warning|Weak Armor,126.8 lbs.,pokemon_champions_assets\pokemon\Vanilluxe.png,,146,115,105,130,115,99,710
+Jolteon,Jolteon,Jolteon,Electric,Volt Absorb|Quick Feet,54 lbs.,pokemon_champions_assets\pokemon\Jolteon.png,,140,85,80,130,115,150,700
+Slowking,Slowking,Slowking,Water/Psychic,Oblivious|Own Tempo|Regenerator,175.3 lbs.,pokemon_champions_assets\pokemon\Slowking.png,,170,95,100,120,130,50,665
+Slowking [Galarian Form],Slowking,Galarian Slowking,Poison/Psychic,Curious Medicine|Own Tempo|Regenerator,175.3 lbs.,pokemon_champions_assets\pokemon\Galarian Slowking.png,Galarian,170,85,100,130,130,50,665
+Umbreon,Umbreon,Umbreon,Dark,Synchronize|Inner Focus,59.5 lbs.,pokemon_champions_assets\pokemon\Umbreon.png,,170,85,130,80,150,85,700
+Clawitzer,Clawitzer,Clawitzer,Water,Mega Launcher,77.8 lbs.,pokemon_champions_assets\pokemon\Clawitzer.png,,146,93,108,140,109,79,675
+Aggron,Aggron,Aggron,Steel/Rock,Sturdy|Rock Head|Heavy Metal,793.7 lbs.,pokemon_champions_assets\pokemon\Aggron.png,,145,130,200,80,80,70,705
+Mega Aggron,Aggron,Mega Aggron,Steel,Filter,870.8 lbs.,pokemon_champions_assets\pokemon\Mega Aggron.png,Mega,145,160,250,80,100,70,805
+Hawlucha,Hawlucha,Hawlucha,Fighting/Flying,Limber|Unburden|Mold Breaker,47.4 lbs.,pokemon_champions_assets\pokemon\Hawlucha.png,,153,112,95,94,83,138,675
+Mega Hawlucha,Hawlucha,Mega Hawlucha,Fighting/Flying,No Guard,55.1 lbs.,pokemon_champions_assets\pokemon\Mega Hawlucha.png,Mega,153,157,120,94,113,138,775
+Azumarill,Azumarill,Azumarill,Water/Fairy,Thick Fat|Huge Power|Sap Sipper,62.8 lbs.,pokemon_champions_assets\pokemon\Azumarill.png,,175,70,100,80,100,70,595
+Skeledirge,Skeledirge,Skeledirge,Fire/Ghost,Blaze|Unaware,719.8 lbs.,pokemon_champions_assets\pokemon\Skeledirge.png,,179,95,120,130,95,86,705
+Spiritomb,Spiritomb,Spiritomb,Ghost/Dark,Pressure|Infiltrator,238.1 lbs.,pokemon_champions_assets\pokemon\Spiritomb.png,,125,112,128,112,128,55,660
+Skarmory,Skarmory,Skarmory,Steel/Flying,Keen Eye|Sturdy|Weak Armor,111.3 lbs.,pokemon_champions_assets\pokemon\Skarmory.png,,140,100,160,60,90,90,640
+Mega Skarmory,Skarmory,Mega Skarmory,Steel/Flying,Stalwart,89.1 lbs.,pokemon_champions_assets\pokemon\Mega Skarmory.png,Mega,140,160,130,60,120,130,740
+Eelektross,Eelektross,Eelektross,Electric,Levitate,177.5 lbs.,pokemon_champions_assets\pokemon\Eelektross.png,,160,135,100,125,100,70,690
+Mega Eelektross,Eelektross,Mega Eelektross,Electric,Eelevate,396.8 lbs.,pokemon_champions_assets\pokemon\Mega Eelektross.png,Mega,160,165,100,155,110,100,790
+Ampharos,Ampharos,Ampharos,Electric,Static|Plus,135.6 lbs.,pokemon_champions_assets\pokemon\Ampharos.png,,165,95,105,135,110,75,685
+Mega Ampharos,Ampharos,Mega Ampharos,Electric/Dragon,Mold Breaker,135.6 lbs.,pokemon_champions_assets\pokemon\Mega Ampharos.png,Mega,165,115,125,185,130,65,785
+Slowbro,Slowbro,Slowbro,Water/Psychic,Oblivious|Own Tempo|Regenerator,173.1 lbs.,pokemon_champions_assets\pokemon\Slowbro.png,,170,95,130,120,100,50,665
+Slowbro [Galarian Form],Slowbro,Galarian Slowbro,Poison/Psychic,Quick Draw|Own Tempo|Regenerator,155.4 lbs.,pokemon_champions_assets\pokemon\Galarian Slowbro.png,Galarian,170,120,115,120,90,50,665
+Mega Slowbro,Slowbro,Mega Slowbro,Water/Psychic,Shell Armor,264.6 lbs.,pokemon_champions_assets\pokemon\Mega Slowbro.png,Mega,170,95,200,150,100,50,765
+Steelix,Steelix,Steelix,Steel/Ground,Rock Head|Sturdy|Sheer Force,881.8 lbs.,pokemon_champions_assets\pokemon\Steelix.png,,150,105,220,75,85,50,685
+Mega Steelix,Steelix,Mega Steelix,Steel/Ground,Sand Force,1631.4 lbs.,pokemon_champions_assets\pokemon\Mega Steelix.png,Mega,150,145,250,75,115,50,785
+Audino,Audino,Audino,Normal,Healer|Regenerator|Klutz,68.3 lbs.,pokemon_champions_assets\pokemon\Audino.png,,178,80,106,80,106,70,620
+Mega Audino,Audino,Mega Audino,Normal/Fairy,Healer,70.5 lbs.,pokemon_champions_assets\pokemon\Mega Audino.png,Mega,178,80,146,100,146,70,720
+Abomasnow,Abomasnow,Abomasnow,Grass/Ice,Snow Warning|Soundproof,298.7 lbs.,pokemon_champions_assets\pokemon\Abomasnow.png,,165,112,95,112,105,80,669
+Mega Abomasnow,Abomasnow,Mega Abomasnow,Grass/Ice,Snow Warning,407.9 lbs.,pokemon_champions_assets\pokemon\Mega Abomasnow.png,Mega,165,152,125,152,125,50,769
+Ditto,Ditto,Ditto,Normal,Limber|Imposter,8.8 lbs.,pokemon_champions_assets\pokemon\Ditto.png,,123,68,68,68,68,68,463
+Heliolisk,Heliolisk,Heliolisk,Electric/Normal,Dry Skin|Sand Veil|Solar Power,46.3 lbs.,pokemon_champions_assets\pokemon\Heliolisk.png,,137,75,72,129,114,129,656
+Houndoom,Houndoom,Houndoom,Dark/Fire,Early Bird|Flash Fire|Unnerve,77.2 lbs.,pokemon_champions_assets\pokemon\Houndoom.png,,150,110,70,130,100,115,675
+Mega Houndoom,Houndoom,Mega Houndoom,Dark/Fire,Solar Power,109.1 lbs.,pokemon_champions_assets\pokemon\Mega Houndoom.png,Mega,150,110,110,160,110,135,775
+Crabominable,Crabominable,Crabominable,Fighting/Ice,Hyper Cutter|Iron Fist|Anger Point,396.8 lbs.,pokemon_champions_assets\pokemon\Crabominable.png,,172,152,97,82,87,63,653
+Mega Crabominable,Crabominable,Mega Crabominable,Fighting/Ice,Iron Fist,557.3 lbs.,pokemon_champions_assets\pokemon\Mega Crabominable.png,Mega,172,177,142,82,127,53,753
+Serperior,Serperior,Serperior,Grass,Overgrow|Contrary,138.9 lbs.,pokemon_champions_assets\pokemon\Serperior.png,,150,95,115,95,115,133,703
+Alcremie,Alcremie,Alcremie,Fairy,Sweet Veil|Aroma Veil,1.1 lbs.,pokemon_champions_assets\pokemon\Alcremie.png,,140,80,95,130,141,84,670
+Golurk,Golurk,Golurk,Ground/Ghost,Iron Fist|Klutz|No Guard,727.5 lbs.,pokemon_champions_assets\pokemon\Golurk.png,,164,144,100,75,100,75,658
+Mega Golurk,Golurk,Mega Golurk,Ground/Ghost,Unseen Fist,727.5 lbs.,pokemon_champions_assets\pokemon\Mega Golurk.png,Mega,164,179,125,90,125,75,758
+Noivern,Noivern,Noivern,Flying/Dragon,Frisk|Infiltrator|Telepathy,187.4 lbs.,pokemon_champions_assets\pokemon\Noivern.png,,160,90,100,117,100,143,710
+Hippowdon,Hippowdon,Hippowdon,Ground,Sand Stream|Sand Force,661.4 lbs.,pokemon_champions_assets\pokemon\Hippowdon.png,,183,132,138,88,92,67,700
+Houndstone,Houndstone,Houndstone,Ghost,Sand Rush|Fluffy,33.1 lbs.,pokemon_champions_assets\pokemon\Houndstone.png,,147,121,120,70,117,88,663
+Krookodile,Krookodile,Krookodile,Ground/Dark,Intimidate|Moxie|Anger Point,212.3 lbs.,pokemon_champions_assets\pokemon\Krookodile.png,,170,137,100,85,90,112,694
+Palafin [Hero Form],Palafin,Palafin Hero Form,Water,Zero to Hero,214.7 lbs.,pokemon_champions_assets\pokemon\Palafin Hero Form.png,Hero Form,175,180,117,126,107,120,825
+Palafin,Palafin,Palafin Zero Form,Water,Zero to Hero,132.7 lbs.,pokemon_champions_assets\pokemon\Palafin Zero Form.png,Zero Form,175,90,92,73,82,120,632
+Feraligatr,Feraligatr,Feraligatr,Water,Torrent|Sheer Force,195.8 lbs.,pokemon_champions_assets\pokemon\Feraligatr.png,,160,125,120,99,103,98,705
+Mega Feraligatr,Feraligatr,Mega Feraligatr,Water/Dragon,Dragonize,239.9 lbs.,pokemon_champions_assets\pokemon\Mega Feraligatr.png,Mega,160,180,145,109,113,98,805
+Infernape,Infernape,Infernape,Fire/Fighting,Blaze|Iron Fist,121.3 lbs.,pokemon_champions_assets\pokemon\Infernape.png,,151,124,91,124,91,128,709
+Wyrdeer,Wyrdeer,Wyrdeer,Normal/Psychic,Intimidate|Frisk|Sap Sipper,209.7 lbs.,pokemon_champions_assets\pokemon\Wyrdeer.png,,178,125,92,125,95,85,700
+Dragalge,Dragalge,Dragalge,Poison/Dragon,Poison Point|Poison Touch|Adaptability,179.7 lbs.,pokemon_champions_assets\pokemon\Dragalge.png,,140,95,110,117,143,64,669
+Mega Dragalge,Dragalge,Mega Dragalge,Poison/Dragon,Regenerator,221.1 lbs.,pokemon_champions_assets\pokemon\Mega Dragalge.png,Mega,140,105,125,152,183,64,769
+Espeon,Espeon,Espeon,Psychic,Synchronize|Magic Bounce,58.4 lbs.,pokemon_champions_assets\pokemon\Espeon.png,,140,85,80,150,115,130,700
+Manectric,Manectric,Manectric,Electric,Static|Lightning Rod|Minus,88.6 lbs.,pokemon_champions_assets\pokemon\Manectric.png,,145,95,80,125,80,125,650
+Mega Manectric,Manectric,Mega Manectric,Electric,Intimidate,97 lbs.,pokemon_champions_assets\pokemon\Mega Manectric.png,Mega,145,95,100,155,100,155,750
+Chesnaught,Chesnaught,Chesnaught,Grass/Fighting,Overgrow|Bulletproof,198.4 lbs.,pokemon_champions_assets\pokemon\Chesnaught.png,,163,127,142,94,95,84,705
+Mega Chesnaught,Chesnaught,Mega Chesnaught,Grass/Fighting,Bulletproof,198.4 lbs.,pokemon_champions_assets\pokemon\Mega Chesnaught.png,Mega,163,157,192,94,135,64,805
+Conkeldurr,Conkeldurr,Conkeldurr,Fighting,Guts|Sheer Force|Iron Fist,191.8 lbs.,pokemon_champions_assets\pokemon\Conkeldurr.png,,180,160,115,75,85,65,680
+Glaceon,Glaceon,Glaceon,Ice,Snow Cloak|Ice Body,57.1 lbs.,pokemon_champions_assets\pokemon\Glaceon.png,,140,80,130,150,115,85,700
+Perrserker,Perrserker,Perrserker,Steel,Battle Armor|Tough Claws|Steely Spirit,61.7 lbs.,pokemon_champions_assets\pokemon\Perrserker.png,,145,130,120,70,80,70,615
+Salazzle,Salazzle,Salazzle,Poison/Fire,Corrosion|Oblivious,48.9 lbs.,pokemon_champions_assets\pokemon\Salazzle.png,,143,84,80,131,80,137,655
+Arboliva,Arboliva,Arboliva,Grass/Normal,Seed Sower|Harvest,106.3 lbs.,pokemon_champions_assets\pokemon\Arboliva.png,,153,89,110,145,129,59,685
+Mudsdale,Mudsdale,Mudsdale,Ground,Own Tempo|Stamina|Inner Focus,2028.3 lbs.,pokemon_champions_assets\pokemon\Mudsdale.png,,175,145,120,75,105,55,675
+Decidueye,Decidueye,Decidueye,Grass/Ghost,Overgrow|Long Reach,80.7 lbs.,pokemon_champions_assets\pokemon\Decidueye.png,,153,127,95,120,120,90,705
+Decidueye [Hisuian Form],Decidueye,Hisuian Decidueye,Grass/Fighting,Overgrow|Scrappy,81.6 lbs.,pokemon_champions_assets\pokemon\Hisuian Decidueye.png,Hisuian,163,132,100,115,115,80,705
+Cofagrigus,Cofagrigus,Cofagrigus,Ghost,Mummy,168.7 lbs.,pokemon_champions_assets\pokemon\Cofagrigus.png,,133,70,165,115,125,50,658
+Vileplume,Vileplume,Vileplume,Grass/Poison,Chlorophyll|Effect Spore,41 lbs.,pokemon_champions_assets\pokemon\Vileplume.png,,150,100,105,130,110,70,665
+Mr. Mime,Mr. Mime,Mr. Mime,Psychic/Fairy,Soundproof|Filter|Technician,120.2 lbs.,pokemon_champions_assets\pokemon\Mr. Mime.png,,115,65,85,120,140,110,635
+Reuniclus,Reuniclus,Reuniclus,Psychic,Overcoat|Magic Guard|Regenerator,44.3 lbs.,pokemon_champions_assets\pokemon\Reuniclus.png,,185,85,95,145,105,50,665
+Vaporeon,Vaporeon,Vaporeon,Water,Water Absorb|Hydration,63.9 lbs.,pokemon_champions_assets\pokemon\Vaporeon.png,,205,85,80,130,115,85,700
+Wigglytuff,Wigglytuff,Wigglytuff,Normal/Fairy,Cute Charm|Competitive|Frisk,26.5 lbs.,pokemon_champions_assets\pokemon\Wigglytuff.png,,215,90,65,105,70,65,610
+Rhyperior,Rhyperior,Rhyperior,Ground/Rock,Lightning Rod|Solid Rock|Reckless,623.5 lbs.,pokemon_champions_assets\pokemon\Rhyperior.png,,190,160,150,75,75,60,710
+Persian,Persian,Persian,Normal,Limber|Technician|Unnerve,70.5 lbs.,pokemon_champions_assets\pokemon\Persian.png,,140,90,80,85,85,135,615
+Persian [Alolan Form],Persian,Alolan Persian,Dark,Fur Coat|Technician|Rattled,72.8 lbs.,pokemon_champions_assets\pokemon\Alolan Persian.png,Alolan,140,80,80,95,85,135,615
+Heracross,Heracross,Heracross,Bug/Fighting,Swarm|Guts|Moxie,119 lbs.,pokemon_champions_assets\pokemon\Heracross.png,,155,145,95,60,115,105,675
+Mega Heracross,Heracross,Mega Heracross,Bug/Fighting,Skill Link,137.8 lbs.,pokemon_champions_assets\pokemon\Mega Heracross.png,Mega,155,205,135,60,125,95,775
+Torterra,Torterra,Torterra,Grass/Ground,Overgrow|Shell Armor,683.4 lbs.,pokemon_champions_assets\pokemon\Torterra.png,,170,129,125,95,105,76,700
+Aurorus,Aurorus,Aurorus,Rock/Ice,Refrigerate|Snow Warning,496 lbs.,pokemon_champions_assets\pokemon\Aurorus.png,,198,97,92,119,112,78,696
+Medicham,Medicham,Medicham,Fighting/Psychic,Pure Power|Telepathy,69.4 lbs.,pokemon_champions_assets\pokemon\Medicham.png,,135,80,95,80,95,100,585
+Mega Medicham,Medicham,Mega Medicham,Fighting/Psychic,Pure Power,69.4 lbs.,pokemon_champions_assets\pokemon\Mega Medicham.png,Mega,135,120,105,100,105,120,685
+Machamp,Machamp,Machamp,Fighting,Guts|No Guard|Steadfast,286.6 lbs.,pokemon_champions_assets\pokemon\Machamp.png,,165,150,100,85,105,75,680
+Scolipede,Scolipede,Scolipede,Bug/Poison,Poison Point|Swarm|Speed Boost,442 lbs.,pokemon_champions_assets\pokemon\Scolipede.png,,135,120,109,75,89,132,660
+Mega Scolipede,Scolipede,Mega Scolipede,Bug/Poison,Shell Armor,508.2 lbs.,pokemon_champions_assets\pokemon\Mega Scolipede.png,Mega,135,160,169,95,119,82,760
+Mr. Rime,Mr. Rime,Mr. Rime,Ice/Psychic,Tangled Feet|Screen Cleaner|Ice Body,128.3 lbs.,pokemon_champions_assets\pokemon\Mr. Rime.png,,155,105,95,130,120,90,695
+Glalie,Glalie,Glalie,Ice,Inner Focus|Ice Body|Moody,565.5 lbs.,pokemon_champions_assets\pokemon\Glalie.png,,155,100,100,100,100,100,655
+Mega Glalie,Glalie,Mega Glalie,Ice,Refrigerate,772.1 lbs.,pokemon_champions_assets\pokemon\Mega Glalie.png,Mega,155,140,100,140,100,120,755
+Runerigus,Runerigus,Runerigus,Ground/Ghost,Wandering Spirit,146.8 lbs.,pokemon_champions_assets\pokemon\Runerigus.png,,133,115,165,70,125,50,658
+Beedrill,Beedrill,Beedrill,Bug/Poison,Swarm|Sniper,65 lbs.,pokemon_champions_assets\pokemon\Beedrill.png,,140,110,60,65,100,95,570
+Mega Beedrill,Beedrill,Mega Beedrill,Bug/Poison,Adaptability,89.3 lbs.,pokemon_champions_assets\pokemon\Mega Beedrill.png,Mega,140,170,60,35,100,165,670
+Pikachu,Pikachu,Pikachu,Electric,Static|Lightning Rod,13.2 lbs.,pokemon_champions_assets\pokemon\Pikachu.png,,110,75,60,70,70,110,495
+Pidgeot,Pidgeot,Pidgeot,Normal/Flying,Keen Eye|Tangled Feet|Big Pecks,87.1 lbs.,pokemon_champions_assets\pokemon\Pidgeot.png,,158,100,95,90,90,121,654
+Mega Pidgeot,Pidgeot,Mega Pidgeot,Normal/Flying,No Guard,111.3 lbs.,pokemon_champions_assets\pokemon\Mega Pidgeot.png,Mega,158,100,100,155,100,141,754
+Tauros,Tauros,Tauros,Normal,Intimidate|Anger Point|Sheer Force,194.9 lbs.,pokemon_champions_assets\pokemon\Tauros.png,,150,120,115,60,90,130,665
+Tauros [Paldean Form (Aqua Breed)],Tauros,Paldean Tauros Aqua Breed,Fighting/Water,Intimidate|Anger Point|Cud Chew,242.5 lbs.,pokemon_champions_assets\pokemon\Paldean Tauros Aqua Breed.png,Paldean Aqua Breed,150,130,125,50,90,120,665
+Tauros [Paldean Form (Blaze Breed)],Tauros,Paldean Tauros Blaze Breed,Fighting/Fire,Intimidate|Anger Point|Cud Chew,187.4 lbs.,pokemon_champions_assets\pokemon\Paldean Tauros Blaze Breed.png,Paldean Blaze Breed,150,130,125,50,90,120,665
+Tauros [Paldean Form (Combat Breed)],Tauros,Paldean Tauros Combat Breed,Fighting,Intimidate|Anger Point|Cud Chew,253.5 lbs.,pokemon_champions_assets\pokemon\Paldean Tauros Combat Breed.png,Paldean Combat Breed,150,130,125,50,90,120,665
+Hydrapple,Hydrapple,Hydrapple,Grass/Dragon,Supersweet Syrup|Regenerator|Sticky Hold,205 lbs.,pokemon_champions_assets\pokemon\Hydrapple.png,,181,100,130,140,100,64,715
+Quaquaval,Quaquaval,Quaquaval,Water/Fighting,Torrent|Moxie,136.5 lbs.,pokemon_champions_assets\pokemon\Quaquaval.png,,160,140,100,105,95,105,705
+Banette,Banette,Banette,Ghost,Insomnia|Frisk|Cursed Body,27.6 lbs.,pokemon_champions_assets\pokemon\Banette.png,,139,135,85,103,83,85,630
+Mega Banette,Banette,Mega Banette,Ghost,Prankster,28.7 lbs.,pokemon_champions_assets\pokemon\Mega Banette.png,Mega,139,185,95,113,103,95,730
+Liepard,Liepard,Liepard,Dark,Limber|Unburden|Prankster,82.7 lbs.,pokemon_champions_assets\pokemon\Liepard.png,,139,108,70,108,70,126,621
+Aromatisse,Aromatisse,Aromatisse,Fairy,Healer|Aroma Veil,34.2 lbs.,pokemon_champions_assets\pokemon\Aromatisse.png,,176,92,92,119,109,49,637
+Morpeko,Morpeko,Morpeko,Electric/Dark,Hunger Switch,6.6 lbs.,pokemon_champions_assets\pokemon\Morpeko.png,,133,115,78,90,78,117,611
+Toxicroak,Toxicroak,Toxicroak,Poison/Fighting,Anticipation|Dry Skin|Poison Touch,97.9 lbs.,pokemon_champions_assets\pokemon\Toxicroak.png,,158,126,85,106,85,105,665
+Orthworm,Orthworm,Orthworm,Steel,Earth Eater|Sand Veil,683.4 lbs.,pokemon_champions_assets\pokemon\Orthworm.png,,145,105,165,80,75,85,655
+Sharpedo,Sharpedo,Sharpedo,Water/Dark,Rough Skin|Speed Boost,195.8 lbs.,pokemon_champions_assets\pokemon\Sharpedo.png,,145,140,60,115,60,115,635
+Mega Sharpedo,Sharpedo,Mega Sharpedo,Water/Dark,Strong Jaw,287.3 lbs.,pokemon_champions_assets\pokemon\Mega Sharpedo.png,Mega,145,160,90,130,85,125,735
+Tyrantrum,Tyrantrum,Tyrantrum,Rock/Dragon,Strong Jaw|Rock Head,595.2 lbs.,pokemon_champions_assets\pokemon\Tyrantrum.png,,157,141,139,89,79,91,696
+Garganacl,Garganacl,Garganacl,Rock,Purifying Salt|Sturdy|Clear Body,529.1 lbs.,pokemon_champions_assets\pokemon\Garganacl.png,,175,120,150,65,110,55,675
+Squawkabilly,Squawkabilly,Squawkabilly,Normal/Flying,Intimidate|Hustle|Guts|Sheer Force,5.3 lbs.,pokemon_champions_assets\pokemon\Squawkabilly.png,,157,116,71,65,71,112,592
+Gogoat,Gogoat,Gogoat,Grass,Sap Sipper|Grass Pelt,200.6 lbs.,pokemon_champions_assets\pokemon\Gogoat.png,,198,120,82,117,101,88,706
+Trevenant,Trevenant,Trevenant,Ghost/Grass,Natural Cure|Frisk|Harvest,156.5 lbs.,pokemon_champions_assets\pokemon\Trevenant.png,,160,130,96,85,102,76,649
+Victreebel,Victreebel,Victreebel,Grass/Poison,Chlorophyll|Gluttony,34.2 lbs.,pokemon_champions_assets\pokemon\Victreebel.png,,155,125,85,120,90,90,665
+Mega Victreebel,Victreebel,Mega Victreebel,Grass/Poison,Innards Out,276.7 lbs.,pokemon_champions_assets\pokemon\Mega Victreebel.png,Mega,155,145,105,155,115,90,765
+Mabosstiff,Mabosstiff,Mabosstiff,Dark,Intimidate|Guard Dog|Stakeout,134.5 lbs.,pokemon_champions_assets\pokemon\Mabosstiff.png,,155,140,110,80,90,105,680
+Emboar,Emboar,Emboar,Fire/Fighting,Blaze|Reckless,330.7 lbs.,pokemon_champions_assets\pokemon\Emboar.png,,185,143,85,120,85,85,703
+Mega Emboar,Emboar,Mega Emboar,Fire/Fighting,Mold Breaker,397.5 lbs.,pokemon_champions_assets\pokemon\Mega Emboar.png,Mega,185,168,95,130,130,95,803
+Rampardos,Rampardos,Rampardos,Rock,Mold Breaker|Sheer Force,226 lbs.,pokemon_champions_assets\pokemon\Rampardos.png,,172,185,80,85,70,78,670
+Florges,Florges,Florges Red Flower,Fairy,Flower Veil|Symbiosis,22 lbs.,pokemon_champions_assets\pokemon\Florges Red Flower.png,Red Flower,153,85,88,132,174,95,727
+Chimecho,Chimecho,Chimecho,Psychic,Levitate,2.2 lbs.,pokemon_champions_assets\pokemon\Chimecho.png,,150,70,100,115,110,85,630
+Mega Chimecho,Chimecho,Mega Chimecho,Psychic/Steel,Levitate,17.6 lbs.,pokemon_champions_assets\pokemon\Mega Chimecho.png,Mega,150,70,130,155,140,85,730
+Thievul,Thievul,Thievul,Dark,Run Away|Unburden|Stakeout,43.9 lbs.,pokemon_champions_assets\pokemon\Thievul.png,,145,78,78,107,112,110,630
+Pangoro,Pangoro,Pangoro,Fighting/Dark,Iron Fist|Mold Breaker|Scrappy,299.8 lbs.,pokemon_champions_assets\pokemon\Pangoro.png,,170,144,98,89,91,78,670
+Leafeon,Leafeon,Leafeon,Grass,Leaf Guard|Chlorophyll,56.2 lbs.,pokemon_champions_assets\pokemon\Leafeon.png,,140,130,150,80,85,115,700
+Slurpuff,Slurpuff,Slurpuff,Fairy,Sweet Veil|Unburden,11 lbs.,pokemon_champions_assets\pokemon\Slurpuff.png,,157,100,106,105,95,92,655
+Beartic,Beartic,Beartic,Ice,Snow Cloak|Slush Rush|Swift Swim,573.2 lbs.,pokemon_champions_assets\pokemon\Beartic.png,,170,150,100,90,100,70,680
+Farfetch'd,Farfetch'd,Farfetch'd,Normal/Flying,Keen Eye|Inner Focus|Defiant,33.1 lbs.,pokemon_champions_assets\pokemon\Farfetch'd.png,,127,110,75,78,82,80,552
+Toucannon,Toucannon,Toucannon,Normal/Flying,Keen Eye|Skill Link|Sheer Force,57.3 lbs.,pokemon_champions_assets\pokemon\Toucannon.png,,155,140,95,95,95,80,660
+Musharna,Musharna,Musharna,Psychic,Forewarn|Synchronize|Telepathy,133.4 lbs.,pokemon_champions_assets\pokemon\Musharna.png,,191,75,105,127,115,49,662
+Swalot,Swalot,Swalot,Poison,Liquid Ooze|Sticky Hold|Gluttony,176.4 lbs.,pokemon_champions_assets\pokemon\Swalot.png,,175,93,103,93,103,75,642
+Avalugg,Avalugg,Avalugg,Ice,Own Tempo|Ice Body|Sturdy,1113.3 lbs.,pokemon_champions_assets\pokemon\Avalugg.png,,170,137,204,64,66,48,689
+Avalugg [Hisuian Form],Avalugg,Hisuian Avalugg,Ice/Rock,Strong Jaw|Ice Body|Sturdy,578.5 lbs.,pokemon_champions_assets\pokemon\Hisuian Avalugg.png,Hisuian,170,147,204,54,56,58,689
+Luxray,Luxray,Luxray,Electric,Rivalry|Intimidate|Guts,92.6 lbs.,pokemon_champions_assets\pokemon\Luxray.png,,155,140,99,115,99,90,698
+Roserade,Roserade,Roserade,Grass/Poison,Natural Cure|Poison Point|Technician,32 lbs.,pokemon_champions_assets\pokemon\Roserade.png,,135,90,85,145,125,110,690
+Bastiodon,Bastiodon,Bastiodon,Rock/Steel,Sturdy|Soundproof,329.6 lbs.,pokemon_champions_assets\pokemon\Bastiodon.png,,135,72,188,67,158,50,670
+Falinks,Falinks,Falinks,Fighting,Battle Armor|Defiant,136.7 lbs.,pokemon_champions_assets\pokemon\Falinks.png,,140,120,120,90,80,95,645
+Mega Falinks,Falinks,Mega Falinks,Fighting,Defiant,218.3 lbs.,pokemon_champions_assets\pokemon\Mega Falinks.png,Mega,140,155,155,90,85,120,745
+Pinsir,Pinsir,Pinsir,Bug,Hyper Cutter|Mold Breaker|Moxie,121.3 lbs.,pokemon_champions_assets\pokemon\Pinsir.png,,140,145,120,75,90,105,675
+Mega Pinsir,Pinsir,Mega Pinsir,Bug/Flying,Aerilate,130.1 lbs.,pokemon_champions_assets\pokemon\Mega Pinsir.png,Mega,140,175,140,85,110,125,775
+Polteageist,Polteageist,Polteageist,Ghost,Weak Armor|Cursed Body,.9 lbs.,pokemon_champions_assets\pokemon\Polteageist.png,,135,85,85,154,134,90,683
+Diggersby,Diggersby,Diggersby,Normal/Ground,Pickup|Cheek Pouch|Huge Power,93.5 lbs.,pokemon_champions_assets\pokemon\Diggersby.png,,160,76,97,70,97,98,598
+Gourgeist,Gourgeist,Gourgeist,Ghost/Grass,Pickup|Frisk|Insomnia,27.6 lbs.,pokemon_champions_assets\pokemon\Gourgeist.png,,140,110,142,78,95,104,669
+Gourgeist [Jumbo Variety],Gourgeist,Gourgeist Jumbo Variety,Ghost/Grass,Pickup|Frisk|Insomnia,86 lbs.,pokemon_champions_assets\pokemon\Gourgeist Jumbo Variety.png,Jumbo Variety,160,120,142,78,95,74,669
+Gourgeist [Large Variety],Gourgeist,Gourgeist Large Variety,Ghost/Grass,Pickup|Frisk|Insomnia,30.9 lbs.,pokemon_champions_assets\pokemon\Gourgeist Large Variety.png,Large Variety,150,115,142,78,95,89,669
+Gourgeist [Small Variety],Gourgeist,Gourgeist Small Variety,Ghost/Grass,Pickup|Frisk|Insomnia,20.9 lbs.,pokemon_champions_assets\pokemon\Gourgeist Small Variety.png,Small Variety,130,105,142,78,95,119,669
+Dedenne,Dedenne,Dedenne,Electric/Fairy,Cheek Pouch|Pickup|Plus,4.9 lbs.,pokemon_champions_assets\pokemon\Dedenne.png,,142,78,77,101,87,121,606
+Flareon,Flareon,Flareon,Fire,Flash Fire|Guts,55.1 lbs.,pokemon_champions_assets\pokemon\Flareon.png,,140,150,80,115,130,85,700
+Barbaracle,Barbaracle,Barbaracle,Rock/Water,Tough Claws|Sniper|Pickpocket,211.6 lbs.,pokemon_champions_assets\pokemon\Barbaracle.png,,147,125,135,74,106,88,675
+Mega Barbaracle,Barbaracle,Mega Barbaracle,Rock/Fighting,Tough Claws,220.5 lbs.,pokemon_champions_assets\pokemon\Mega Barbaracle.png,Mega,147,160,150,84,126,108,775
+Emolga,Emolga,Emolga,Electric/Flying,Static|Motor Drive,11 lbs.,pokemon_champions_assets\pokemon\Emolga.png,,130,95,80,95,80,123,603
+Arbok,Arbok,Arbok,Poison,Intimidate|Shed Skin|Unnerve,143.3 lbs.,pokemon_champions_assets\pokemon\Arbok.png,,135,115,89,85,99,100,623
+Flapple,Flapple,Flapple,Grass/Dragon,Ripen|Gluttony|Hustle,2.2 lbs.,pokemon_champions_assets\pokemon\Flapple.png,,145,130,100,115,80,90,660
+Passimian,Passimian,Passimian,Fighting,Receiver|Defiant,182.5 lbs.,pokemon_champions_assets\pokemon\Passimian.png,,175,140,110,60,80,100,665
+Stunfisk,Stunfisk,Stunfisk,Ground/Electric,Static|Limber|Sand Veil,24.3 lbs.,pokemon_champions_assets\pokemon\Stunfisk.png,,184,86,104,101,119,52,646
+Stunfisk [Galarian Form],Stunfisk,Galarian Stunfisk,Ground/Steel,Mimicry,45.2 lbs.,pokemon_champions_assets\pokemon\Galarian Stunfisk.png,Galarian,184,101,119,86,104,52,646
+Sandaconda,Sandaconda,Sandaconda,Ground,Sand Spit|Shed Skin|Sand Veil,144.4 lbs.,pokemon_champions_assets\pokemon\Sandaconda.png,,147,127,145,85,90,91,685
+Castform,Castform,Castform,Normal,Forecast,1.8 lbs.,pokemon_champions_assets\pokemon\Castform.png,,145,90,90,90,90,90,595
+Castform [Rainy Form],Castform,Castform Rainy Form,Water,Forecast,1.8 lbs.,pokemon_champions_assets\pokemon\Castform Rainy Form.png,Rainy Form,145,90,90,90,90,90,595
+Castform [Snowy Form],Castform,Castform Snowy Form,Ice,Forecast,1.8 lbs.,pokemon_champions_assets\pokemon\Castform Snowy Form.png,Snowy Form,145,90,90,90,90,90,595
+Castform [Sunny Form],Castform,Castform Sunny Form,Fire,Forecast,1.8 lbs.,pokemon_champions_assets\pokemon\Castform Sunny Form.png,Sunny Form,145,90,90,90,90,90,595
+Forretress,Forretress,Forretress,Bug/Steel,Sturdy|Overcoat,277.3 lbs.,pokemon_champions_assets\pokemon\Forretress.png,,150,110,160,80,80,60,640
+Ariados,Ariados,Ariados,Bug/Poison,Swarm|Insomnia|Sniper,73.9 lbs.,pokemon_champions_assets\pokemon\Ariados.png,,145,110,90,80,90,60,575
+Appletun,Appletun,Appletun,Grass/Dragon,Ripen|Gluttony|Thick Fat,28.7 lbs.,pokemon_champions_assets\pokemon\Appletun.png,,185,105,100,120,100,50,660
+Qwilfish,Qwilfish,Qwilfish,Water/Poison,Poison Point|Swift Swim|Intimidate,8.6 lbs.,pokemon_champions_assets\pokemon\Qwilfish.png,,140,115,105,75,75,105,615
+Furfrou,Furfrou,Furfrou Natural Form,Normal,Fur Coat,61.7 lbs.,pokemon_champions_assets\pokemon\Furfrou Natural Form.png,Natural Form,150,100,80,85,110,122,647
+Garbodor,Garbodor,Garbodor,Poison,Stench|Weak Armor|Aftermath,236.6 lbs.,pokemon_champions_assets\pokemon\Garbodor.png,,155,115,102,80,102,95,649
+Simipour,Simipour,Simipour,Water,Gluttony|Torrent,63.9 lbs.,pokemon_champions_assets\pokemon\Simipour.png,,150,118,83,118,83,121,673
+Simisear,Simisear,Simisear,Fire,Gluttony|Blaze,61.7 lbs.,pokemon_champions_assets\pokemon\Simisear.png,,150,118,83,118,83,121,673
+Watchog,Watchog,Watchog,Normal,Illuminate|Keen Eye|Analytic,59.5 lbs.,pokemon_champions_assets\pokemon\Watchog.png,,135,105,89,80,89,97,595
+Simisage,Simisage,Simisage,Grass,Gluttony|Overgrow,67.2 lbs.,pokemon_champions_assets\pokemon\Simisage.png,,150,118,83,118,83,121,673

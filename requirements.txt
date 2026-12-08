@@ -1,0 +1,19 @@
+# Data pulls (Champions Battle Data API, Limitless API, PokéAPI)
+requests>=2.34
+
+# Data handling and SQL (sqlite3 ships with Python)
+pandas>=3.1
+numpy>=2.5
+
+# Charts (no pandas built-in plotting)
+matplotlib>=3.11
+seaborn>=0.13.2
+
+# Models and metrics
+scikit-learn>=1.9
+statsmodels>=0.14
+
+# Running the notebooks top to bottom
+ipykernel>=7.4
+nbformat>=5.10
+nbconvert>=7.16
